@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Colagem em profundidade ao redor do título central. Fotos se afastam na rolagem. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

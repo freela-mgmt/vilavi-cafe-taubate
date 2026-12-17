@@ -1,0 +1,1 @@
+Paleta e fontes de ui-ux-pro-max-output.md em tokens.json. Tema Tailwind e fontes locais. Contraste com gradiente escuro sobre fotografias.

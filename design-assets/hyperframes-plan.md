@@ -1,0 +1,3 @@
+https://deltacafes.com/en
+{'stage': 'Colagem em profundidade ao redor do título central. Fotos se afastam na rolagem.', 'source': 'Aproximação do cabeçalho e capítulos do ciclo do café', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [302899, 2074130, 1855214], 'progress': 'scroll 0–85vh reversível', 'catalog': 'C', 'applied': 'C'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/vilavi-cafe-taubate/motion. 

@@ -1,0 +1,1 @@
+module.exports={"colors": {"ink": "#78350F", "paper": "#FEF3C7", "accent": "#92400E", "on": "#FFFFFF", "brand": "#92400E", "reverse": "#FFFFFF"}, "fontFamily": {"display": ["Display", "serif"], "body": ["Body", "sans-serif"]}}

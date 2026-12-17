@@ -1,0 +1,27 @@
+{
+  "brand": "ViLaVi",
+  "sub": "Café Bistrô",
+  "title": "Uma pausa|para o café.",
+  "desc": "Cafés especiais, doces e encontros em frente ao Sítio do Picapau Amarelo.",
+  "cta": "Reservar uma mesa",
+  "section": "À mesa na ViLaVi",
+  "items": [
+    [
+      "Café e companhia",
+      "Descubra o café especial do dia e escolha um doce ou salgado para acompanhar."
+    ],
+    [
+      "Encomendas",
+      "Vai levar para casa? Consulte os bolos disponíveis e combine a retirada na loja."
+    ],
+    [
+      "Eventos",
+      "Conte a data e o tamanho do grupo para planejar uma confraternização no bistrô."
+    ]
+  ],
+  "address": "Av. Monteiro Lobato, 163 - Chacara do Visc., Taubaté - SP, 12050-730",
+  "number": "5512997970776",
+  "name": "ViLaVi Café Bistrô",
+  "slug": "vilavi-cafe-taubate",
+  "mode": "C"
+}
