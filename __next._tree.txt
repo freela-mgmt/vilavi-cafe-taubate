@@ -1,0 +1,3 @@
+:HL["/vilavi-cafe-taubate/_next/static/css/242cbedaf3028a33.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"vrKwxe5nzqBDMqaFKCFJS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
