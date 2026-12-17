@@ -37,7 +37,7 @@ function Opening(){
  <div className="mt-8"><Link light href={'#'+anchor}>{cta}</Link></div></div>
  </div>
  <div className="mx-[5vw] flex items-center justify-between gap-5 border-t border-paper/40 py-5 md:py-6">
- <div className="flex flex-1 gap-6 md:gap-[4vw]">{c.chapters.map(([title],i)=><button key={title} aria-label={title} aria-pressed={i===chapter} onClick={()=>change(i)} className="chapter flex items-center gap-3 py-2 text-sm"><span className="text-xs">0{i+1}</span><span className="hidden md:inline">{title}</span></button>)}</div>
+ <div className="flex flex-1 gap-6 md:gap-[4vw]">{c.chapters.map(([title],i)=><button key={title} aria-label={'0'+(i+1)+' '+title} aria-pressed={i===chapter} onClick={()=>change(i)} className="chapter flex items-center gap-3 py-2 text-sm"><span className="text-xs">0{i+1}</span><span className="hidden md:inline">{title}</span></button>)}</div>
  <div className="flex gap-2"><button className="round" aria-label="Capítulo anterior" onClick={()=>change((chapter+2)%3)}><Arrow turn={180}/></button><button className="round" aria-label="Próximo capítulo" onClick={()=>change((chapter+1)%3)}><Arrow/></button></div></div>
  </section>
 }
@@ -78,8 +78,21 @@ function Menu(){
  <figure className="relative md:order-first"><img key={pic} src={photo(pic)} alt="" className="h-[44svh] w-full rounded-t-full object-cover md:h-[min(48vw,700px)]" loading="lazy"/><figcaption className="mt-3 text-center text-xs">Foto ilustrativa · A seleção varia com o dia.</figcaption></figure>
  </section>
 }
+function Embed({src,title,style,video=false}:{src:string,title:string,style:string,video?:boolean}){
+ const ref=useRef<HTMLDivElement>(null)
+ const [ready,show]=useState(false)
+ useEffect(()=>{
+   if(!('IntersectionObserver' in window)){show(true);return}
+   const observer=new IntersectionObserver(([entry])=>{
+     if(entry.isIntersecting){show(true);observer.disconnect()}
+   },{rootMargin:'240px'})
+   if(ref.current)observer.observe(ref.current)
+   return ()=>observer.disconnect()
+ },[])
+ return <div ref={ref} className={style}>{ready?<iframe key={src} data-studio-video={video?'true':undefined} className="block size-full rounded-xl" title={title} src={src} allowFullScreen allow="encrypted-media; picture-in-picture" />:<div className="grid size-full place-items-center text-ink">{title}</div>}</div>
+}
 function Reel({code,title,wide=false}:{code:string,title:string,wide?:boolean}){
- return <div className="min-w-0"><iframe key={code} data-studio-video="true" className={'mx-auto block w-full rounded-xl bg-white '+(wide?'aspect-video min-h-[390px]':'h-[595px] max-w-[450px]')} loading="lazy" src={'https://www.instagram.com/reel/'+code+'/embed/'} title={'ViLaVi · '+title} allowFullScreen allow="encrypted-media; picture-in-picture" />
+ return <div className="min-w-0"><Embed video style={'mx-auto block w-full rounded-xl bg-white '+(wide?'aspect-video min-h-[390px]':'h-[595px] max-w-[450px]')} src={'https://www.instagram.com/reel/'+code+'/embed/'} title={'ViLaVi · '+title} />
  <a className="textlink mt-3 text-sm" href={ig+'reel/'+code+'/'}>Assistir no Instagram <Arrow turn={-45}/></a></div>
 }
 function Films(){
@@ -112,7 +125,7 @@ export default function Home(){
  <Quiz/><Films/><Calendar/>
  <section id="encomendas" className="pad grid items-center gap-10 bg-brand text-paper md:grid-cols-2 md:gap-[7vw]">
  <div><p className="eyebrow">Encomendas · Retirada no bistrô</p><h2 className="my-5">ViLaVi pra levar.</h2><p className="prosecopy mb-8">Vai reunir a família? O bolo de nozes faz parte das encomendas de fim de ano. Consulte os sabores disponíveis, o tamanho e a data de retirada.</p><Link light href={wa('Quero encomendar um bolo. Podemos conversar sobre sabores, tamanhos e retirada?')}>Encomendar um bolo</Link></div>
- <div className="mx-auto w-full max-w-[420px]"><iframe title="Bolo de nozes do ViLaVi" loading="lazy" className="h-[min(133vw,535px)] w-full rounded-xl bg-white" src="https://www.instagram.com/p/DgDB7_9BRgM/embed/"/><a className="textlink mt-3" href={ig+'p/DgDB7_9BRgM/'}>Ver o bolo no Instagram <Arrow turn={-45}/></a></div>
+ <div className="mx-auto w-full max-w-[420px]"><Embed title="Bolo de nozes do ViLaVi" style="h-[min(133vw,535px)] w-full rounded-xl bg-white bg-white" src="https://www.instagram.com/p/DgDB7_9BRgM/embed/"/><a className="textlink mt-3" href={ig+'p/DgDB7_9BRgM/'}>Ver o bolo no Instagram <Arrow turn={-45}/></a></div>
  </section>
  <section className="pad grid items-center gap-10 md:grid-cols-2 md:gap-[7vw]" id="grupos"><img src={photo(2)} alt="" className="aspect-[5/4] w-full rounded-t-full object-cover" loading="lazy"/><div><p className="eyebrow">Reservas e confraternizações</p><h2 className="my-5">Quem vem com você?</h2><p className="prosecopy mb-8">Para uma mesa entre amigos ou um encontro da equipe, conte pra gente a data, o horário e quantas pessoas vêm. A casa confirma a disponibilidade pelo WhatsApp.</p><Link href={wa('Quero combinar um encontro no bistrô. Podemos falar sobre datas e número de pessoas?')}>Consultar reserva</Link></div></section>
  <section id="visita" className="pad grid gap-10 bg-ink text-paper md:grid-cols-2">
