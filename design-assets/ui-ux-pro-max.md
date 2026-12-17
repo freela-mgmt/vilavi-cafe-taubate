@@ -1,1 +1,1 @@
-Paleta e fontes de ui-ux-pro-max-output.md em tokens.json. Tema Tailwind e fontes locais. Contraste com gradiente escuro sobre fotografias.
+Consulta specialty coffee cafe boutique reconferida. Saída original em ui-ux-pro-max-output.md. Calistoga para títulos, Inter para texto e controles, arquivos locais. Fundo #FEF3C7, títulos #78350F, blocos e acentos #92400E. Gradientes de contraste sobre as imagens.

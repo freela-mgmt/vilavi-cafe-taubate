@@ -9,3 +9,13 @@ https://www.pexels.com/photo/302899/
 https://www.pexels.com/photo/2074130/
 https://www.pexels.com/photo/1855214/
 Fontes locais via Fontsource, licenças em public/media.
+
+A página apresenta dez seções e usa o catálogo de cafeteria v3. Editar apps/web/content/site.json para atualizar a agenda e as opções. Instagram fornece seis Reels e uma publicação incorporada. O player depende do serviço externo e tem link alternativo. Conferir datas e autorizações antes de uma versão definitiva.
+
+Outras fotos ilustrativas do Pexels
+https://www.pexels.com/photo/4820817/
+https://www.pexels.com/photo/1695052/
+https://www.pexels.com/photo/230325/
+https://www.pexels.com/photo/2159106/
+https://www.pexels.com/photo/373639/
+https://www.pexels.com/photo/312418/

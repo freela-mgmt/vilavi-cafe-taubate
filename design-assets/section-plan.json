@@ -1,0 +1,362 @@
+{
+  "creationMode": "segment-catalog",
+  "segment": "cafeteria",
+  "selected_version": "v3",
+  "artDirectionId": "taubate-ref-be9bac871285",
+  "artDirectionSha256": "3421ee030fb505efd894f395f9ea66c2dfa30f0e06a9e505d854031bab43efc9",
+  "catalog": "catalog/segments/segment-recipes.json",
+  "catalog_sha256": "87ce4a09b296d8c03140c4d15ea7f285501f204c9ced26d32e41e84ab56d69bd",
+  "schema_version": "1.0.0",
+  "reason": "v3 incorpora origem, preparo, vídeos e agenda. v1 enfatiza destaques, v2 depende de preços e pedido rápido sem cobertura integral.",
+  "recipe": {
+    "id": "v3",
+    "name": "Origem, preparo e ambiente",
+    "strategy": "exploration",
+    "objective": "Permitir explorar a oferta com contexto, autoria e profundidade editorial.",
+    "suggested_when": "Há variedade de ofertas ou trabalhos e conteúdo suficiente para exploração com contexto.",
+    "main_cta": {
+      "label": "Explorar o menu",
+      "target": "Vincular a um destino confirmado de agendamento, pedido, catálogo ou contato; nunca inventar uma URL."
+    },
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero",
+        "title": "Hero / abertura",
+        "requirement": "required",
+        "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+        "purpose": "Criar abertura editorial para cafeteria, com título específico, fotografia autorizada e índice de exploração por métodos, bebidas e acompanhamentos confirmados. Evitar vídeo automático; usar composição assimétrica e continuidade com a próxima seção. Manter CTA “Explorar o menu” acessível.",
+        "layout": "editorial-photo-and-index",
+        "content_requirements": [
+          "proposta central confirmada",
+          "CTA com destino real",
+          "mídia adequada ao enquadramento e com origem/licença registrada"
+        ],
+        "composition_prompt": "Criar abertura editorial para cafeteria, com título específico, fotografia autorizada e índice de exploração por métodos, bebidas e acompanhamentos confirmados. Evitar vídeo automático; usar composição assimétrica e continuidade com a próxima seção. Manter CTA “Explorar o menu” acessível.",
+        "motion": {
+          "pattern": "editorial-entry",
+          "purpose": "Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms.",
+          "prompt": "Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms. Não animar separadamente cada palavra, nem atrasar links do índice.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Hero / abertura. Criar abertura editorial para cafeteria, com título específico, fotografia autorizada e índice de exploração por métodos, bebidas e acompanhamentos confirmados. Evitar vídeo automático; usar composição assimétrica e continuidade com a próxima seção. Manter CTA “Explorar o menu” acessível. Movimento: Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms. Não animar separadamente cada palavra, nem atrasar links do índice. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+        "order": 1,
+        "review_id": "cafeteria/v3/hero"
+      },
+      {
+        "id": "menu",
+        "type": "menu",
+        "title": "Cardápio / oferta gastronômica",
+        "requirement": "recommended",
+        "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+        "purpose": "Apresentar cafés, acompanhamentos e opções de café da manhã de cafeteria com navegação por métodos, bebidas e acompanhamentos confirmados. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Intercalar contexto editorial curto com categorias; não misturar itens fictícios para completar a grade.",
+        "layout": "editorial-filtered-catalog",
+        "content_requirements": [
+          "itens e categorias reais",
+          "descrições confirmadas",
+          "preços e disponibilidade quando atuais"
+        ],
+        "composition_prompt": "Apresentar cafés, acompanhamentos e opções de café da manhã de cafeteria com navegação por métodos, bebidas e acompanhamentos confirmados. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Intercalar contexto editorial curto com categorias; não misturar itens fictícios para completar a grade.",
+        "motion": {
+          "pattern": "instant-filter-and-hover",
+          "purpose": "Resultados de busca/filtro devem mudar imediatamente, sem animação de entrada por digitação.",
+          "prompt": "Resultados de busca/filtro devem mudar imediatamente, sem animação de entrada por digitação. Apenas em ponteiro fino, imagem de card clicável pode ampliar até 1.02 em 240ms; manter foco visível.",
+          "tools": [
+            "CSS + estado do catálogo"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Filtros em uma coluna ou faixa acessível; cartões legíveis e nenhuma ação exclusiva de hover.",
+          "reduced_motion": "Sem zoom ou deslocamento; resultados e controles permanecem funcionais."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem catálogo estruturado: lista editorial curta de categorias confirmadas com consulta. Não simular estoque, reserva ou compra.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Cardápio / oferta gastronômica. Apresentar cafés, acompanhamentos e opções de café da manhã de cafeteria com navegação por métodos, bebidas e acompanhamentos confirmados. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Intercalar contexto editorial curto com categorias; não misturar itens fictícios para completar a grade. Movimento: Resultados de busca/filtro devem mudar imediatamente, sem animação de entrada por digitação. Apenas em ponteiro fino, imagem de card clicável pode ampliar até 1.02 em 240ms; manter foco visível. Celular: Filtros em uma coluna ou faixa acessível; cartões legíveis e nenhuma ação exclusiva de hover. Movimento reduzido: Sem zoom ou deslocamento; resultados e controles permanecem funcionais. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem catálogo estruturado: lista editorial curta de categorias confirmadas com consulta. Não simular estoque, reserva ou compra.",
+        "order": 2,
+        "review_id": "cafeteria/v3/menu"
+      },
+      {
+        "id": "gallery",
+        "type": "gallery",
+        "title": "Galeria",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Mostrar registros reais de cafeteria relacionados a cafés, acompanhamentos e opções de café da manhã. Organizar por história/contexto: pedido, participação da empresa e trabalho apresentado, sem inventar resultados. Identificar stock, render e antes/depois quando usados; não atribuir produção de terceiros à empresa.",
+        "layout": "editorial-project-stories",
+        "content_requirements": [
+          "imagens reais/permitidas",
+          "legendas e contexto",
+          "identificação de material ilustrativo"
+        ],
+        "composition_prompt": "Mostrar registros reais de cafeteria relacionados a cafés, acompanhamentos e opções de café da manhã. Organizar por história/contexto: pedido, participação da empresa e trabalho apresentado, sem inventar resultados. Identificar stock, render e antes/depois quando usados; não atribuir produção de terceiros à empresa.",
+        "motion": {
+          "pattern": "manual-gallery",
+          "purpose": "Revelar uma vez cada bloco visual com até 8px de deslocamento e opacidade em 240ms.",
+          "prompt": "Revelar uma vez cada bloco visual com até 8px de deslocamento e opacidade em 240ms. Na galeria, permitir navegação manual com scroll-snap e setas; sem rotação automática.",
+          "tools": [
+            "CSS / galeria nativa"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Galeria em uma coluna ou trilho manual; preservar proporção e permitir ver a mídia sem corte crítico.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Para espaços de mídia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Para galeria, portfólio ou cases que exijam prova de trabalho real, não usar stock como prova de execução; manter somente registros reais autorizados e omitir alegações sem evidência.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Galeria. Mostrar registros reais de cafeteria relacionados a cafés, acompanhamentos e opções de café da manhã. Organizar por história/contexto: pedido, participação da empresa e trabalho apresentado, sem inventar resultados. Identificar stock, render e antes/depois quando usados; não atribuir produção de terceiros à empresa. Movimento: Revelar uma vez cada bloco visual com até 8px de deslocamento e opacidade em 240ms. Na galeria, permitir navegação manual com scroll-snap e setas; sem rotação automática. Celular: Galeria em uma coluna ou trilho manual; preservar proporção e permitir ver a mídia sem corte crítico. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Para espaços de mídia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Para galeria, portfólio ou cases que exijam prova de trabalho real, não usar stock como prova de execução; manter somente registros reais autorizados e omitir alegações sem evidência.",
+        "order": 3,
+        "review_id": "cafeteria/v3/gallery"
+      },
+      {
+        "id": "craft",
+        "type": "craft",
+        "title": "Processo e detalhes",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Apresentar processo e detalhes relacionado a cafés, acompanhamentos e opções de café da manhã de cafeteria, usando detalhes reais, imagens nítidas e legendas com contexto. Explorar processo, materiais ou ambiente em sequência editorial, sem alegações não documentadas.",
+        "layout": "editorial-detail-sequence",
+        "content_requirements": [
+          "etapas ou detalhes documentados",
+          "fotos reais ou ilustrações identificadas"
+        ],
+        "composition_prompt": "Apresentar processo e detalhes relacionado a cafés, acompanhamentos e opções de café da manhã de cafeteria, usando detalhes reais, imagens nítidas e legendas com contexto. Explorar processo, materiais ou ambiente em sequência editorial, sem alegações não documentadas.",
+        "motion": {
+          "pattern": "once-per-image-reveal",
+          "purpose": "Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms.",
+          "prompt": "Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms. Sem parallax contínuo nem loops adicionais ao vídeo da hero.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Processo e detalhes. Apresentar processo e detalhes relacionado a cafés, acompanhamentos e opções de café da manhã de cafeteria, usando detalhes reais, imagens nítidas e legendas com contexto. Explorar processo, materiais ou ambiente em sequência editorial, sem alegações não documentadas. Movimento: Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms. Sem parallax contínuo nem loops adicionais ao vídeo da hero. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+        "order": 4,
+        "review_id": "cafeteria/v3/craft"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "title": "Sobre a empresa",
+        "requirement": "recommended",
+        "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+        "purpose": "Apresentar sobre a empresa de cafeteria em texto factual e retratos/imagens autorizados, relacionados a cafés, acompanhamentos e opções de café da manhã. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+        "layout": "portrait-and-editorial-copy",
+        "content_requirements": [
+          "descrição factual da empresa",
+          "história e diferenciais somente se documentados"
+        ],
+        "composition_prompt": "Apresentar sobre a empresa de cafeteria em texto factual e retratos/imagens autorizados, relacionados a cafés, acompanhamentos e opções de café da manhã. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+        "motion": {
+          "pattern": "image-reveal",
+          "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+          "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Sobre a empresa. Apresentar sobre a empresa de cafeteria em texto factual e retratos/imagens autorizados, relacionados a cafés, acompanhamentos e opções de café da manhã. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+        "order": 5,
+        "review_id": "cafeteria/v3/about"
+      },
+      {
+        "id": "agenda",
+        "type": "agenda",
+        "title": "Programação",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Organizar programação de cafeteria em lista ou tabela com datas/horários confirmados, modalidade/unidade e contato para disponibilidade. Separar informação publicada de vaga ou reserva confirmada; sem calendário fictício que prometa disponibilidade real.",
+        "layout": "editorial-agenda",
+        "content_requirements": [
+          "eventos e datas publicados",
+          "informações de reserva/entrada quando reais"
+        ],
+        "composition_prompt": "Organizar programação de cafeteria em lista ou tabela com datas/horários confirmados, modalidade/unidade e contato para disponibilidade. Separar informação publicada de vaga ou reserva confirmada; sem calendário fictício que prometa disponibilidade real.",
+        "motion": {
+          "pattern": "static-schedule",
+          "purpose": "Manter datas, horários e disponibilidade parados.",
+          "prompt": "Manter datas, horários e disponibilidade parados. Filtros e troca de período atualizam imediatamente e preservam foco; não usar rolagem automática.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem agenda atual: omitir datas e oferecer consulta de disponibilidade.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Programação. Organizar programação de cafeteria em lista ou tabela com datas/horários confirmados, modalidade/unidade e contato para disponibilidade. Separar informação publicada de vaga ou reserva confirmada; sem calendário fictício que prometa disponibilidade real. Movimento: Manter datas, horários e disponibilidade parados. Filtros e troca de período atualizam imediatamente e preservam foco; não usar rolagem automática. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem agenda atual: omitir datas e oferecer consulta de disponibilidade.",
+        "order": 6,
+        "review_id": "cafeteria/v3/agenda"
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "title": "Contato e próximo passo",
+        "requirement": "required",
+        "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+        "purpose": "Encerrar o percurso de cafeteria com o CTA “Explorar o menu”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+        "layout": "contact-action-panel",
+        "content_requirements": [
+          "canais comerciais publicados/validados",
+          "endereço e horários quando disponíveis",
+          "destino da ação principal"
+        ],
+        "composition_prompt": "Encerrar o percurso de cafeteria com o CTA “Explorar o menu”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+        "motion": {
+          "pattern": "button-press",
+          "purpose": "Dar feedback de pressão somente no botão acionado: scale .",
+          "prompt": "Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+        "implementation_prompt": "Segmento: Cafeteria. Seção: Contato e próximo passo. Encerrar o percurso de cafeteria com o CTA “Explorar o menu”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+        "order": 7,
+        "review_id": "cafeteria/v3/contact"
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "review_id": "cafeteria/v3/hero",
+      "decision": "include",
+      "targets": [
+        "inicio"
+      ],
+      "reason": "Três capítulos sobre café especial, cozinha e cultura."
+    },
+    {
+      "review_id": "cafeteria/v3/menu",
+      "decision": "adapt",
+      "targets": [
+        "mesa"
+      ],
+      "reason": "Ofertas nas legendas da loja, sem presumir tabela ou estoque."
+    },
+    {
+      "review_id": "cafeteria/v3/gallery",
+      "decision": "adapt",
+      "targets": [
+        "filmes"
+      ],
+      "reason": "Seis Reels oficiais divididos por tema."
+    },
+    {
+      "review_id": "cafeteria/v3/craft",
+      "decision": "include",
+      "targets": [
+        "globinho"
+      ],
+      "reason": "Globinho com vídeo da casa."
+    },
+    {
+      "review_id": "cafeteria/v3/about",
+      "decision": "include",
+      "targets": [
+        "origem"
+      ],
+      "reason": "Família Pereira e o café de Carmo de Minas."
+    },
+    {
+      "review_id": "cafeteria/v3/agenda",
+      "decision": "adapt",
+      "targets": [
+        "cultura"
+      ],
+      "reason": "Oficina, degustação e murais com data e fonte."
+    },
+    {
+      "review_id": "cafeteria/v3/contact",
+      "decision": "include",
+      "targets": [
+        "visita"
+      ],
+      "reason": "Endereço da loja, mapa e telefone reais."
+    },
+    {
+      "review_id": "vilavi/perfil",
+      "decision": "include",
+      "targets": [
+        "perfil"
+      ],
+      "reason": "Guia de notas inspirado no quiz da referência."
+    },
+    {
+      "review_id": "vilavi/encomendas",
+      "decision": "include",
+      "targets": [
+        "encomendas"
+      ],
+      "reason": "Bolo de nozes e retirada anunciados pela loja."
+    },
+    {
+      "review_id": "vilavi/grupos",
+      "decision": "include",
+      "targets": [
+        "grupos"
+      ],
+      "reason": "Reservas para confraternizações no Linktree."
+    }
+  ],
+  "cta": "Explorar o menu → #mesa",
+  "sequence": [
+    "inicio",
+    "origem",
+    "mesa",
+    "globinho",
+    "perfil",
+    "filmes",
+    "cultura",
+    "encomendas",
+    "grupos",
+    "visita"
+  ],
+  "mobile": "Empilhar imagem e texto, abrir índice no menu, priorizar toque. Sem movimento reduzir a quadros legíveis."
+}

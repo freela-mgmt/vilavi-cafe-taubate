@@ -1,8 +1,1 @@
-Revisão local em 1366 e 390 px · capturas hero, mid, full e static em research/vilavi-cafe-taubate. Colagem em profundidade ao redor do título central. Fotos se afastam na rolagem.
-Fotos Pexels ilustrativas em WebP. Fontes locais. Verificar identidade, fotos e escopo com o negócio antes do lançamento. Adaptação editorial, sem copiar os arquivos ou o site inteiro.
-
-|Área|Resultado|
-|---|---|
-|Abertura|Carga e interação verificadas|
-|Movimento reduzido|Alternativa sem animação|
-|Contato e localização|Atalhos diretos, sem envio automático|
+Revisão das dez seções em desktop e celular em research/vilavi-cafe-taubate/v2/comparison.md. Movimento em v2/motion.md. Verificação de fotos, seleção do menu, índice, perfil e contato em test1440, test390, test320. Embeds de terceiros com links alternativos. Imagens ilustrativas identificadas no menu e no rodapé. O destaque do bolo foi atualizado para incluir a publicação da loja.

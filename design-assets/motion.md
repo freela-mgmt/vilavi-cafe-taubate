@@ -1,1 +1,1 @@
-Emil · entrada única e curta para guiar a leitura. Colagem em profundidade ao redor do título central. Fotos se afastam na rolagem. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.
+Emil · alternância voluntária de capítulos com foco estável e sem autoplay. Profundidade na história da origem, reversível e sem capturar rolagem. Menu e quiz respondem de imediato. Evitar movimento contínuo sobre o texto.
