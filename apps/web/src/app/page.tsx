@@ -14,6 +14,7 @@ function Link({href,children,light=false}:{href:string,children:React.ReactNode,
  return <a className={'pill '+(light?'bg-paper text-ink':'bg-ink text-paper')} href={href}>{children}<Arrow turn={href.startsWith('#')?90:-45}/></a>
 }
 const asset=(file:string)=>'/'+c.slug+'/media/'+file
+const thumb=(name:string|number)=>asset('t'+name+'.webp')
 const covers=['6201667','1','7699723']
 function Opening(){
  const [chapter,set]=useState(0),[paused,pause]=useState(false),[visible,show]=useState(false)
@@ -57,7 +58,7 @@ function Opening(){
  <section id="inicio" ref={ref} className={paused?'paused':''}>
  <div className="hero">
  {covers.map((clip,i)=><div key={clip} className="take" style={{opacity:chapter===i?1:0}}>
- {i===1?<img src={photo(1)} alt=""/>:<video muted playsInline loop data-index={i} preload="none" poster={asset(clip+'.webp')} aria-hidden="true">
+ {i===1?<img src={photo(1)} fetchPriority="low" alt=""/>:<video muted playsInline loop data-index={i} preload="none" poster={asset(clip+'.webp')} aria-hidden="true">
  {i===0&&<source media="(max-width:640px)" src={asset('clip5870.mp4')}/>}<source src={asset(clip+'.mp4')}/></video>}</div>)}
  <div className="shade absolute inset-0"/>
  <div className="headline" key={chapter}>
@@ -65,16 +66,16 @@ function Opening(){
  <Link light href={'#'+anchor}>{cta}</Link>
  </div>
  <aside className="quick">
- <a href="#mesa"><span>Menu <Arrow turn={-45}/></span><img src={photo(5)} alt=""/>Doces da casa</a>
- <a href="#globinho"><img src={photo(7)} alt=""/>Café no Globinho <Arrow turn={-45}/></a>
- <a href="#cultura"><img src={photo(2)} alt=""/><span>Arte na casa<small>Veja a agenda do bistrô</small></span><Arrow turn={-45}/></a>
+ <a href="#mesa"><span>Menu <Arrow turn={-45}/></span><img src={thumb(5)} alt=""/>Doces da casa</a>
+ <a href="#globinho"><img src={thumb(7)} alt=""/>Café no Globinho <Arrow turn={-45}/></a>
+ <a href="#cultura"><img src={thumb(2)} alt=""/><span>Arte na casa<small>Veja a agenda do bistrô</small></span><Arrow turn={-45}/></a>
  </aside>
  <div className="lower"><div className="indices">{c.chapters.map(([title],i)=><button key={title} aria-pressed={i===chapter} onClick={()=>change(i)}>
- <img src={asset(covers[i]+'.webp')} alt=""/><span><small>0{i+1}</small>{title}</span>
+ <img src={thumb(covers[i])} alt=""/><span><small>0{i+1}</small>{title}</span>
  {i===chapter&&<i style={{animationDuration:duration[i]+'ms',animationPlayState:playing?'running':'paused'}} onAnimationEnd={()=>change((chapter+1)%3)}/>}</button>)}</div>
  <button className="round" aria-label={paused?'Reproduzir capítulos':'Pausar capítulos'} onClick={()=>pause(!paused)}>{paused?'▶':'Ⅱ'}</button></div>
  </div>
- <div className="strip"><div>{[0,1].map(k=><div key={k} aria-hidden={k?true:undefined}>{c.highlights.map(([text,pic,id])=><a tabIndex={k?-1:0} href={'#'+id} key={text}><img src={photo(Number(pic))} loading="lazy" alt=""/><span>{text}<Arrow turn={-45}/></span></a>)}</div>)}</div></div>
+ <div className="strip"><div>{[0,1].map(k=><div key={k} aria-hidden={k?true:undefined}>{c.highlights.map(([text,pic,id])=><a tabIndex={k?-1:0} href={'#'+id} key={text}><img src={thumb(pic)} loading="lazy" alt=""/><span>{text}<Arrow turn={-45}/></span></a>)}</div>)}</div></div>
  </section></>
 }
 function Origin(){

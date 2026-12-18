@@ -2,7 +2,7 @@
 
 Validado snapshot 96628449b553762b7cfabdb36ad3bb6000c423efeeef19357ba861b51accd147 · 9 regiões, 10 destinos. Raízes, relações, amostras e hashes conferidos. Escopo e limites em reference-engineering/report.md. Evidências originais permanecem na biblioteca local.
 
-## Export d478a491876172893e584e39e8ca2cb58d8fcb96ba7daf2337a58e375898af36
+## Export 168a19cd2990076c21bcb76d6258598fd15cce2a2bc565241760eccaf006058a
 
 Comparação por seção, y inicial a partir do topo e altura em px. Originais no snapshot e medições locais em v3/final<largura>.json. Para conteúdo institucional substituído, comparar função, ritmo e composição.
 
@@ -26,11 +26,11 @@ Abertura 855 px. Sem overflow, âncoras quebradas ou imagens ausentes.
 Entrada após clique, valores de opacidade originais e observados em tempos equivalentes aproximados.
 
 - 0 ms, alvo 0, medido 0.0 em 0 ms.
-- 261 ms, alvo 0, medido 0.0 em 259 ms.
-- 397 ms, alvo 0.033, medido 0.039 em 414 ms.
-- 622 ms, alvo 0.504, medido 0.458 em 611 ms.
-- 808 ms, alvo 0.937, medido 0.918 em 818 ms.
-- 1007 ms, alvo 1, medido 1.0 em 1017 ms.
+- 261 ms, alvo 0, medido 0.0 em 248 ms.
+- 397 ms, alvo 0.033, medido 0.018 em 397 ms.
+- 622 ms, alvo 0.504, medido 0.353 em 615 ms.
+- 808 ms, alvo 0.937, medido 0.802 em 822 ms.
+- 1007 ms, alvo 1, medido 0.978 em 1004 ms.
 
 ### 390 px
 
@@ -52,11 +52,11 @@ Abertura 802 px. Sem overflow, âncoras quebradas ou imagens ausentes.
 Entrada após clique, valores de opacidade originais e observados em tempos equivalentes aproximados.
 
 - 0 ms, alvo 0, medido 0.0 em 0 ms.
-- 261 ms, alvo 0, medido 0.0 em 255 ms.
-- 397 ms, alvo 0.033, medido 0.039 em 405 ms.
-- 622 ms, alvo 0.504, medido 0.493 em 622 ms.
-- 808 ms, alvo 0.937, medido 0.918 em 805 ms.
-- 1007 ms, alvo 1, medido 1.0 em 1005 ms.
+- 261 ms, alvo 0, medido 0.0 em 254 ms.
+- 397 ms, alvo 0.033, medido 0.022 em 404 ms.
+- 622 ms, alvo 0.504, medido 0.388 em 620 ms.
+- 808 ms, alvo 0.937, medido 0.802 em 804 ms.
+- 1007 ms, alvo 1, medido 0.984 em 1004 ms.
 
 ### 768 px
 
@@ -84,3 +84,7 @@ Abertura 802 px. Sem overflow, âncoras quebradas ou imagens ausentes. Movimento
 A comparação global do Replica ficou em 3,84/100 e não passou. A captura automática mostra a abertura bloqueada por carregamento e consentimento. O algoritmo também tratou a seção de história como ausente apesar de ambas começarem em y=1127 no desktop. O resultado foi preservado em v3/round/replica. Reanimate comparou 64 quadros por dispositivo, com divergência de pixels e atividade temporal. A gravação mistura a rolagem com filmagens distintas e o carregamento dos players. Não há equivalência integral nem comprovação de uma reprodução 1:1.
 
 Revisão dirigida após carregamento usando imagens da página, amostras por seletor e os mesmos viewports. Ajustes retestados em v3/post*, v3/final* e v3/verify3.log. Abertura e história mantêm a transição de escala, miniaturas e número de planos por dispositivo. O hero mede 855/802 px em desktop/celular. A origem usa fotos flutuantes em lugar do arquivo histórico interativo. Sem atribuir o acervo da Delta à empresa. Corrigidos espaço da barra fixa e altura do preparo. O player vertical e a escolha de cinco filmes ampliam o bloco no celular. Duas faixas fotográficas contornam a seleção. O filtro local substitui links institucionais. A duração visual do quiz foi adaptada a uma pergunta e o movimento de expansão é finito. A agenda apresenta datas em peças tipográficas no lugar de imagens de notícias. Encomendas e encontros ocupam o espaço do programa ambiental, sem reproduzir alegações de sustentabilidade. Fechamento menor porque não há a árvore corporativa de links. A variação de comprimentos e a identidade própria são intencionais. Manter como prévia adaptada.
+
+### Revisão de peso da abertura
+
+Compressão do vídeo móvel de 1.795.743 para 729.374 bytes, pôster e fonte priorizados e miniaturas derivadas no trilho. Mesmas posições e tempos. Revalidados título, vídeos, links e navegação nos quatro tamanhos. Evidência em v3/optimizedReview.log e final*.json.
