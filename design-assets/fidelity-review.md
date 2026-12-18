@@ -88,3 +88,6 @@ Revisão dirigida após carregamento usando imagens da página, amostras por sel
 ### Revisão de peso da abertura
 
 Compressão do vídeo móvel de 1.795.743 para 729.374 bytes, pôster e fonte priorizados e miniaturas derivadas no trilho. Mesmas posições e tempos. Revalidados título, vídeos, links e navegação nos quatro tamanhos. Evidência em v3/optimizedReview.log e final*.json.
+
+## Catálogo da casa · 18/12/2026
+A vitrine #mesa substitui o resumo ilustrativo. O mesmo conjunto de 49 produtos alimenta a rota /cardapio/. Quatro itens por página na home, quatro colunas em desktop e duas em celular. Revisão do export em 390 e 1440 px com busca, seleção e ficha. Manter QR e apresentação de origem. Sem alterações à abertura cinematográfica.

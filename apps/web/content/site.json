@@ -27,60 +27,6 @@
       "cultura"
     ]
   ],
-  "menu": [
-    [
-      "Cafés",
-      9,
-      [
-        [
-          "Cafés da Mantiqueira",
-          "A seleção das Irmãs Pereira muda com a safra. Pergunte quais grãos estão no moinho hoje."
-        ],
-        [
-          "Café no Globinho",
-          "Um preparo com sifão de vidro, feito para acompanhar de perto. Consulte o horário do dia."
-        ]
-      ]
-    ],
-    [
-      "Salgados",
-      1,
-      [
-        [
-          "Tortinha de frango",
-          "A cozinha da casa usa flocão de milho nesta releitura do cuscuz."
-        ],
-        [
-          "Tapiocas",
-          "Para um lanche leve. Confira os recheios disponíveis no balcão."
-        ]
-      ]
-    ],
-    [
-      "Doces",
-      5,
-      [
-        [
-          "Cookie de caramelo",
-          "O toque de flor de sal equilibra a doçura do caramelo."
-        ],
-        [
-          "Bolo de nozes",
-          "Uma das criações de fim de ano da casa. Consulte as datas de encomenda."
-        ]
-      ]
-    ],
-    [
-      "Bebidas",
-      7,
-      [
-        [
-          "Sucos veganos",
-          "Pergunte quais sabores a cozinha está preparando hoje."
-        ]
-      ]
-    ]
-  ],
   "films": [
     [
       "DgM5mHyJ52u",

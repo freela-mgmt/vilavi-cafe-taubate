@@ -4,3 +4,5 @@ Em desktop e celular, abertura com corte próprio para retrato, mesa de cozinha 
 
 ## Cardápio digital
 QR preto sobre branco com margem preservada. Conferidos o bloco de acesso, oito imagens ilustrativas e a hierarquia em desktop e celular. Fotos de acervo e Pexels (22884709, 29535632, 37050196, 6133479, 96974). O exemplo de tapioca não confirma o recheio disponível.
+
+Revisão de 18/12/2026. As duas vitrines usam as fotos das 49 fichas comerciais. Há 48 arquivos visualmente distintos por hash de origem. Grade com recorte em arco e foto integral na ficha. Conferidas as capturas em celular e desktop.

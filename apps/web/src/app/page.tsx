@@ -1,12 +1,13 @@
 'use client'
 import {useState,useRef,useEffect} from 'react'
+import Carta from './cardapio/Carta'
 import menu from '../../content/menu.json'
 import c from '../../content/site.json'
 import {frames,duration} from './scene'
 const photo=(i:number)=>'/'+c.slug+'/media/'+i+'.webp'
 const wa=(msg:string)=>'https://wa.me/'+c.number+'?text='+encodeURIComponent('Oi, pessoal do ViLaVi! '+msg)
 const ig='https://www.instagram.com/vilavicafebistro/'
-const links=[['A casa','origem'],['Cardápio','cardapio-digital'],['Bastidores','filmes'],['Programação','cultura'],['Visitar','visita']]
+const links=[['A casa','origem'],['Catálogo','mesa'],['Bastidores','filmes'],['Programação','cultura'],['Visitar','visita']]
 const directions='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.name+' '+c.address)
 function Arrow({turn=0}:{turn?:number}){
  return <svg aria-hidden="true" style={{transform:'rotate('+turn+'deg)'}} width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
@@ -55,7 +56,7 @@ function Opening(){
  <nav><a href="#perfil">Seu café</a><a href="#cultura">Agenda</a><a href="#grupos">Reservas</a></nav>
  <button className="smallnav" aria-label="Abrir navegação" onClick={()=>dialog.current?.showModal()}>Menu <span>☰</span></button>
  </header>
- <dialog ref={dialog} className="drawer"><button onClick={()=>dialog.current?.close()}>Fechar ×</button><nav>{[...links,['Encomendas','encomendas'],['Reservas','grupos']].map(([name,id])=><a key={id} href={'#'+id} onClick={()=>dialog.current?.close()}>{name}<Arrow turn={-45}/></a>)}</nav></dialog>
+ <dialog ref={dialog} className="drawer"><button onClick={()=>dialog.current?.close()}>Fechar ×</button><nav>{[...links,['Cardápio digital','cardapio-digital'],['Encomendas','encomendas'],['Reservas','grupos']].map(([name,id])=><a key={id} href={'#'+id} onClick={()=>dialog.current?.close()}>{name}<Arrow turn={-45}/></a>)}</nav></dialog>
  <section id="inicio" ref={ref} className={paused?'paused':''}>
  <div className="hero">
  {covers.map((clip,i)=><div key={clip} className="take" style={{opacity:chapter===i?1:0}}>
@@ -86,17 +87,6 @@ function Origin(){
  <p>Em Carmo de Minas, a família Pereira cultiva café há mais de 50 anos. Da mesma fazenda vêm grãos com notas de frutas e outros que lembram chocolate.</p></div>
  <div className="album">{[1,8,3,7,5,2,0,4,9,3].map((n,i)=><img key={i} src={photo(n)} alt="" loading="lazy" style={{animationDelay:-i*.77+'s'}}/>)}</div>
  <p className="cropnote">A seleção das Irmãs Pereira acompanha as safras. Pergunte o que chegou ao moinho hoje.</p>
- </section>
-}
-function Menu(){
- const [active,set]=useState(0)
- const [category,pic,items]=c.menu[active] as [string,number,string[][]]
- return <section id="mesa" className="pad grid gap-10 md:grid-cols-2 md:gap-[7vw]">
- <div><p className="eyebrow">Da cozinha e do balcão</p><h2 className="mb-9 mt-4">À mesa.</h2>
- <div className="flex flex-wrap gap-2">{c.menu.map(([cat],i)=><button className={'filter '+(active===i?'bg-ink text-paper':'')} key={String(cat)} onClick={()=>set(i)} aria-pressed={active===i}>{String(cat)}</button>)}</div>
- <div className="mb-8 mt-4" aria-live="polite">{items.map(([item,body])=><div className="border-b border-ink/25 py-6" key={item}><h3>{item}</h3><p className="prosecopy mt-2">{body}</p></div>)}</div>
- <a className="textlink" href={wa('Quais são as opções e preços de '+category.toLowerCase()+' hoje?')}>Consultar opções e preços <Arrow turn={-45}/></a></div>
- <figure className="relative md:order-first"><img key={pic} src={photo(pic)} alt="" className="h-[44svh] w-full rounded-t-full object-cover md:h-[min(48vw,700px)]" loading="lazy"/><figcaption className="mt-3 text-center text-xs">Foto ilustrativa · A seleção varia com o dia.</figcaption></figure>
  </section>
 }
 function Embed({src,title,style,video=false}:{src:string,title:string,style:string,video?:boolean}){
@@ -157,7 +147,13 @@ export default function Home(){
  <section id="globinho" className="pad grid items-center gap-9 bg-brand text-paper md:grid-cols-[.85fr_1.15fr] md:gap-[6vw]">
  <div><p className="eyebrow">Método de preparo · Sifão</p><h2 className="my-5">Café no<br/>Globinho.</h2><p className="prosecopy">A água sobe pelo vidro, encontra o café e volta para o globo de baixo. Na mesa, dá para ver a bebida ganhar cor antes do primeiro gole.</p><p className="prosecopy my-5">A casa divulga esse preparo das 13h às 15h. Confirme antes de vir.</p><a href={wa('Vai ter café no Globinho hoje?')} className="textlink">Consultar o preparo de hoje <Arrow turn={-45}/></a></div>
  <Reel code="Dgmzj3iBk1p" title="O preparo no Globinho" wide/></section>
- <Films/><Menu/>
+ <Films/>
+ <section id="mesa" className="pad text-center">
+ <p className="eyebrow">Da cozinha e do balcão</p>
+ <h2 className="mt-4 mb-6">Catálogo da casa.</h2>
+ <Carta compact/>
+ <div className="mt-7"><Link href={'/'+c.slug+'/cardapio/'}>Abrir cardápio completo</Link></div>
+ </section>
  <section className="pad grid items-center gap-10 bg-ink text-paper md:grid-cols-[1fr_auto]" id="cardapio-digital">
  <div className="max-w-2xl">
  <p className="eyebrow">ViLaVi Café Bistrô</p>
@@ -168,7 +164,7 @@ export default function Home(){
  </div>
  <div className="max-w-xs text-center">
  <img className="mx-auto w-48" src={'/'+c.slug+'/cardapio-qr.png'} alt="QR Code para o cardápio do ViLaVi Café Bistrô"/>
- <p className="my-3 text-sm">Depois de confirmar o cardápio e o endereço definitivo, imprima o QR Code e coloque uma cópia em cada mesa.</p>
+ <p className="my-3 text-sm">Depois de confirmar o endereço definitivo, imprima o QR Code e coloque uma cópia em cada mesa.</p>
  <div className="flex flex-wrap justify-center gap-x-5 text-sm underline underline-offset-4">
  <a className="py-3" download href={'/'+c.slug+'/cardapio-qr.svg'}>Baixar QR em SVG</a>
  <a className="py-3" download href={'/'+c.slug+'/mesa.pdf'}>Imprimir em PDF</a></div></div>

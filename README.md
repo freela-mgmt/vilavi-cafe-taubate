@@ -28,3 +28,5 @@ Revisão cinematográfica de 18/12/2026. Capítulos e cenas em modo B com pausa,
 
 ## Cardápio digital
 [Prévia da carta](https://freela-mgmt.github.io/vilavi-cafe-taubate/cardapio/) e [arte A6](https://freela-mgmt.github.io/vilavi-cafe-taubate/mesa.pdf). Validar itens, imagens, preços e domínio antes do uso comercial.
+
+O catálogo de 18/12/2026 substitui os exemplos. Fotos, descrições e preços do WhatsApp, sem sincronização automática. Validar disponibilidade e alegações alimentares com a casa.

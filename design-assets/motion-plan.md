@@ -2,3 +2,5 @@ Emil · variar ritmo pela tarefa. Entrada com vídeo, próximo capítulo por ín
 
 ## cardapio-digital
 QR estático para leitura imediata. Na carta, a cor dos filtros muda em 150 ms e o resultado é imediato. Conferido com movimento reduzido. Sem nova cena cinematográfica.
+
+Catálogo em #mesa e /cardapio/. Mudanças imediatas de busca e filtro, diálogo nativo com Escape, leve ampliação da imagem ao passar o ponteiro apenas sem redução de movimento.

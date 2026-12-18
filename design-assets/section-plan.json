@@ -625,6 +625,8 @@
     "enabled": true,
     "reason": "Café e bistrô com consumo no salão",
     "url": "https://freela-mgmt.github.io/vilavi-cafe-taubate/cardapio/",
-    "content_status": "mixed"
-  }
+    "content_status": "verified"
+  },
+  "catalog_publication_required": true,
+  "catalog_section": "mesa"
 }

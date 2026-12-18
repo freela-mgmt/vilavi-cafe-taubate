@@ -1,69 +1,358 @@
 {
-  "notice": "Cardápio demonstrativo. Itens e preços ilustrativos, sujeitos à confirmação da casa.",
+  "notice": "Preços do catálogo da casa em 18/12/2026. Confirme a disponibilidade e os valores de hoje com a equipe.",
+  "categories": [
+    "Métodos de preparo",
+    "Com leite ou sorvete",
+    "Doces e bolos",
+    "Salgados e tostadas",
+    "Dietas especiais",
+    "Bebidas",
+    "Especial de Natal",
+    "Massas artesanais"
+  ],
   "items": [
     {
-      "cat": "Cafés",
-      "name": "Café da Mantiqueira",
-      "description": "Grãos das Irmãs Pereira. Consulte a safra do dia.",
-      "photo": 4,
-      "price": 9,
-      "demo": false
+      "id": "34644553885158103",
+      "name": "Hario V60 Coado",
+      "cat": "Métodos de preparo",
+      "description": "Café equilibrado, corpo médio, doçura e notas suaves.",
+      "price": 12.9
     },
     {
-      "cat": "Cafés",
-      "name": "Café no Globinho",
-      "description": "Preparado no sifão de vidro. Consulte os horários.",
-      "photo": 22884709,
-      "price": 18,
-      "demo": false
+      "id": "26087938970863251",
+      "name": "Bolo de Chocolate com Ganache e Geleia",
+      "cat": "Doces e bolos",
+      "description": "Manteiga, açúcar, ovos, leite, farinha de trigo, chocolate 50%, fermento em pó.\nGanache: chocolate 100%, chocolate 50%, creme de leite, açúcar.\nGeleia: morango, açúcar, pectina.",
+      "price": 18.0
     },
     {
-      "cat": "Salgados",
-      "name": "Tortinha de frango",
-      "description": "Releitura do cuscuz com flocão de milho.",
-      "photo": 29535632,
-      "price": 16,
-      "demo": false
+      "id": "26525141533776720",
+      "name": "Tostada de Queijo Canastra com Pesto de Manjericão",
+      "cat": "Salgados e tostadas",
+      "description": "Pão da casa, queijo canastra, muçarela, tomatinho e pesto de manjericão.",
+      "price": 24.5
     },
     {
-      "cat": "Salgados",
-      "name": "Tapioca",
-      "description": "Feita com o recheio do dia. Pergunte pelas opções.",
-      "photo": 37050196,
-      "price": 17,
-      "demo": false
+      "id": "26319264417703761",
+      "name": "Frappè de Café Ovomaltine ou Nutella",
+      "cat": "Com leite ou sorvete",
+      "description": "Sorvete de creme, café e chantilly",
+      "price": 27.8
     },
     {
-      "cat": "Doces",
-      "name": "Cookie de caramelo",
-      "description": "Caramelo com um toque de flor de sal.",
-      "photo": 5,
-      "price": 12,
-      "demo": false
+      "id": "27024153787171283",
+      "name": "Clever",
+      "cat": "Métodos de preparo",
+      "description": "Extração prolongada, encorpada, complexa e notas marcantes.",
+      "price": 12.9
     },
     {
-      "cat": "Doces",
-      "name": "Bolo de nozes",
-      "description": "Por encomenda no fim de ano. Consulte os tamanhos.",
-      "photo": 6133479,
-      "price": null,
-      "demo": false
+      "id": "25204687632541071",
+      "name": "Aeropress",
+      "cat": "Métodos de preparo",
+      "description": "Café complexo, acidez e doçura, corpo e amargor equilibrados.",
+      "price": 12.9
     },
     {
+      "id": "26182290044736724",
+      "name": "Prensa Francesa",
+      "cat": "Métodos de preparo",
+      "description": "Café turvo, encorpado, saboroso e com óleos essenciais extraídos.",
+      "price": 12.9
+    },
+    {
+      "id": "28328734796796147",
+      "name": "V60 Suiren",
+      "cat": "Métodos de preparo",
+      "description": "Café equilibrado, corpo médio, doçura e notas suaves.",
+      "price": 12.9
+    },
+    {
+      "id": "28421326917479035",
+      "name": "Koar",
+      "cat": "Métodos de preparo",
+      "description": "Bebida limpa, com doçura acentuada, acidez equilibrada e mais encorpada.",
+      "price": 12.9
+    },
+    {
+      "id": "28343506021937493",
+      "name": "Choco ViLaVi",
+      "cat": "Com leite ou sorvete",
+      "description": "leite, chocolate 50%, ovomaltine, leite condensado (quente ou gelado)",
+      "price": 19.9
+    },
+    {
+      "id": "26017732811253132",
+      "name": "Afogatto",
+      "cat": "Com leite ou sorvete",
+      "description": "2 bolas de sorvete de creme, castanha de caju, calda de chocolate, lasca de cookies, café.",
+      "price": 21.9
+    },
+    {
+      "id": "26096223133360020",
+      "name": "Mocha Chocolate ou Doce de Leite",
+      "cat": "Com leite ou sorvete",
+      "description": "Café, leite, chantilly (quente ou gelado)",
+      "price": 23.9
+    },
+    {
+      "id": "26215398248088042",
+      "name": "Latte Cremoso",
+      "cat": "Com leite ou sorvete",
+      "description": "Leite com Café (quente ou gelado)",
+      "price": 15.9
+    },
+    {
+      "id": "38183640111284396",
+      "name": "Taça brownie",
+      "cat": "Com leite ou sorvete",
+      "description": "3 bolas de sorvete de creme, brownie, calda de chocolate, calda de morango, chantilly e xerém de castanha de caju",
+      "price": 28.9
+    },
+    {
+      "id": "28249751281350987",
+      "name": "Bolo chuvisco no sítio",
+      "cat": "Doces e bolos",
+      "description": "creme de leite, ovos, açúcar, óleo, farinha de trigo, fermento, canela, doce de leite.",
+      "price": 18.0
+    },
+    {
+      "id": "34395374236744561",
+      "name": "Mané Pelado com Sorvete",
+      "cat": "Doces e bolos",
+      "description": "Mandioca, queijo meia cura, coco ralado, leite, leite de coco, fermento, óleo, açúcar, 1 bola de sorvete de creme.",
+      "price": 20.9
+    },
+    {
+      "id": "27188507270737802",
+      "name": "Mané Pelado",
+      "cat": "Doces e bolos",
+      "description": "Mandioca, queijo meia cura, coco ralado, leite, leite de coco, fermento, óleo, açúcar.",
+      "price": 17.9
+    },
+    {
+      "id": "26354564924233947",
+      "name": "Brownie com Sorvete",
+      "cat": "Doces e bolos",
+      "description": "chocolate 70%, ovos, açúcar, farinhas de trigo, cacau 100%, 1 bola de sorvete de creme, calda de chocolate.",
+      "price": 20.9
+    },
+    {
+      "id": "26266067736343075",
+      "name": "Brownie",
+      "cat": "Doces e bolos",
+      "description": "Chocolate 70%, ovos, açúcar, farinha de trigo, cacau 100%.",
+      "price": 17.9
+    },
+    {
+      "id": "26358218720485472",
+      "name": "Bolo de Nozes",
+      "cat": "Doces e bolos",
+      "description": "Manteiga, açúcar, ovos, óleo, farinha de trigo, água, fermento, nozes.\nRecheio: leite moça, creme de leite, leite.\nCobertura: chantilly e nozes picadas.",
+      "price": 18.0
+    },
+    {
+      "id": "26155003140824004",
+      "name": "Cookie Chocolate",
+      "cat": "Doces e bolos",
+      "description": "Manteiga, açúcar, açúcar mascavo, ovos, farinha de trigo, bicarbonato de sódio, sal, chocolate branco.",
+      "price": 10.5
+    },
+    {
+      "id": "25851980457837525",
+      "name": "Pão com Ovo",
+      "cat": "Salgados e tostadas",
+      "description": "Farinha de trigo, fermento seco, óleo, água, sal, queijo muçarela, queijo parmesão, ricota, ovo, cheiro verde.\nObs: Ovo com gema dura.",
+      "price": 14.0
+    },
+    {
+      "id": "34854069120873175",
+      "name": "Pão de Queijo Recheado",
+      "cat": "Salgados e tostadas",
+      "description": "Polvilho azedo, manteiga, leite, queijo parmesão, queijo meia cura, sal.\nRecheios: requeijão ou requeijão com salame, mussarela ou muçarela com salame",
+      "price": 13.9
+    },
+    {
+      "id": "34156375630676442",
+      "name": "Pão de Queijo",
+      "cat": "Salgados e tostadas",
+      "description": "Polvilho azedo, manteiga, leite, queijo parmesão, queijo meia cura, sal.",
+      "price": 8.9
+    },
+    {
+      "id": "34195771743404569",
+      "name": "Pizza Enrolada",
+      "cat": "Salgados e tostadas",
+      "description": "Farinha de trigo, fermento seco, óleo, leite, queijo, tomate, presunto, orégano, sal.",
+      "price": 12.9
+    },
+    {
+      "id": "28448469591444674",
+      "name": "Tostada casquinha do Visconde",
+      "cat": "Salgados e tostadas",
+      "description": "pão da casa, requeijão, casquinha de parmesão",
+      "price": 16.9
+    },
+    {
+      "id": "25969751806042484",
+      "name": "Pão Tostado da casa com Manteiga ou Requeijão",
+      "cat": "Salgados e tostadas",
+      "description": "Farinha de trigo, farinha integral, gérmen de trigo, azeite, sal, açúcar mascavo, fermento seco.",
+      "price": 10.9
+    },
+    {
+      "id": "26681314381486626",
+      "name": "Bolo de Banana e Cacau",
+      "cat": "Dietas especiais",
+      "description": "Banana, ovo, farelo de aveia, leite de coco em pó, cacau 100%, fermento, chocolate diet.",
+      "price": 11.9
+    },
+    {
+      "id": "25993620230330385",
+      "name": "Cookie de Caramelo Salgado com Creme de Avelã",
+      "cat": "Dietas especiais",
+      "description": "açúcar mascavo, óleo de coco, ovo, farinha de castanha, farinha de arroz, fermento, sal, açúcar demerara, flor de sal, creme de avelã.",
+      "price": 14.0
+    },
+    {
+      "id": "26532382986355057",
+      "name": "Omelete Recheado (2 ovos)",
+      "cat": "Dietas especiais",
+      "description": "Recheio: muçarela, queijo canastra e tomatinho.",
+      "price": 25.8
+    },
+    {
+      "id": "26659565033673259",
+      "name": "Omelete (2 ovos)",
+      "cat": "Dietas especiais",
+      "description": "Ovo, sal.",
+      "price": 15.0
+    },
+    {
+      "id": "28394431293523041",
+      "name": "Bolo de Pamonha cremosa da tia Nastacia",
+      "cat": "Dietas especiais",
+      "description": "milho, leite condensado, leite, manteiga, fermento",
+      "price": 16.0
+    },
+    {
+      "id": "26260760106892581",
+      "name": "Torta de Frango ou Vegetariana",
+      "cat": "Dietas especiais",
+      "description": "Frango, flocão de milho, ovo, azeitona, milho, cenoura, páprica, sal, requeijão, muçarela.\nVegetariana: palmito, flocão de milho, ovo, azeitona, milho, páprica, sal, requeijão, muçarela.",
+      "price": 13.5
+    },
+    {
+      "id": "28311105098522400",
+      "name": "Brisa de maracujá",
       "cat": "Bebidas",
-      "name": "Suco vegano",
-      "description": "Consulte as frutas disponíveis no balcão.",
-      "photo": 96974,
-      "price": 13,
-      "demo": false
+      "description": "polpa de maracujá, açúcar queimado, água\nchá quente ou gelado 300ml",
+      "price": 14.9
     },
     {
+      "id": "34706828922241570",
+      "name": "Sucos de Fruta Polpa (300ml)",
       "cat": "Bebidas",
-      "name": "Cappuccino",
-      "description": "Café com leite cremoso e espuma fina.",
-      "photo": 0,
-      "price": 14,
-      "demo": true
+      "description": "Abacaxi \nFrutas Vermelhas \nLaranja (integral)\nManga\nMorango e Amora\nManga e Maracujá \nAbacaxi e Hibisco",
+      "price": 14.9
+    },
+    {
+      "id": "25864026906632031",
+      "name": "Refrigerantes em Lata",
+      "cat": "Bebidas",
+      "description": "Coca cola \nCoca cola zero\nGuaraná Antarctica\nGuaraná Antarctica zero \nFanta laranja \nSprite\nSchweppes água tônica \nSchweppes",
+      "price": 7.5
+    },
+    {
+      "id": "26199167879744884",
+      "name": "Refrigerantes Mini",
+      "cat": "Bebidas",
+      "description": "",
+      "price": 4.0
+    },
+    {
+      "id": "26737078015899750",
+      "name": "Água com Gás",
+      "cat": "Bebidas",
+      "description": "",
+      "price": 5.0
+    },
+    {
+      "id": "26034673129477225",
+      "name": "Água sem Gás",
+      "cat": "Bebidas",
+      "description": "",
+      "price": 4.0
+    },
+    {
+      "id": "34210731245240409",
+      "name": "Submarino",
+      "cat": "Bebidas",
+      "description": "Café, barrinha de chocolate com caramelo.",
+      "price": 17.0
+    },
+    {
+      "id": "29209819168679588",
+      "name": "Muffin de Mirtilo com Chocolate Branco",
+      "cat": "Especial de Natal",
+      "description": "açúcar demerara, manteiga, farinha de amêndoa, farinha de trigo, bicarbonato de sódio, aveia, açúcar mascavo, ovos, iogurte natural, mirtilo e chocolate branco.",
+      "price": 16.9
+    },
+    {
+      "id": "29294749946859122",
+      "name": "Verrine dos Sonhos",
+      "cat": "Especial de Natal",
+      "description": "cookie de chocolate, geleia de morango e brigadeiro de cream cheese.\nUma sobremesa elegante, delicada e deliciosa.",
+      "price": 18.9
+    },
+    {
+      "id": "30240670378885094",
+      "name": "Tapioca Toda Prosa",
+      "cat": "Especial de Natal",
+      "description": "2 ovos mexidos, lascas de grana padano, tomatinho.\nUma combinação cheia de personalidade",
+      "price": 24.9
+    },
+    {
+      "id": "29786532827610996",
+      "name": "Tapioca Delícia",
+      "cat": "Especial de Natal",
+      "description": "Presunto e queijo: 2 fatias de presunto, 2 fatias de muçarela e tomatinho cereja, OU\nCaprese: 2 fatias de muçarela, lascas de queijo canastra e tomatinhos.",
+      "price": 18.9
+    },
+    {
+      "id": "27507991675541765",
+      "name": "Polpeta de carne 30g cada",
+      "cat": "Massas artesanais",
+      "description": "3 unidades",
+      "price": 7.5
+    },
+    {
+      "id": "28744022375204746",
+      "name": "Ravioli de muçarela de búfala com limão siciliano",
+      "cat": "Massas artesanais",
+      "description": "Molho à bolonhesa ou molho de tomate da casa. Opcional: parmesão ralado.",
+      "price": 49.9
+    },
+    {
+      "id": "29112446971691070",
+      "name": "Sorrentino de costela",
+      "cat": "Massas artesanais",
+      "description": "Molho à bolonhesa ou molho de tomate da casa. Opcional: parmesão ralado.",
+      "price": 49.9
+    },
+    {
+      "id": "28745130275104872",
+      "name": "Talharim",
+      "cat": "Massas artesanais",
+      "description": "Molho à bolonhesa ou molho de tomate da casa. Opcional: parmesão ralado.",
+      "price": 39.9
+    },
+    {
+      "id": "28179660591696330",
+      "name": "Nhoque de Batata",
+      "cat": "Massas artesanais",
+      "description": "Molho à bolonhesa ou molho de tomate da casa. Opcional: parmesão ralado.",
+      "price": 39.9
     }
   ]
 }

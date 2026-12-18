@@ -15,8 +15,8 @@ export default function Cardapio(){
    <span className="font-display text-lg sm:text-2xl">{c.name}</span>
   </header>
   <h1 className="font-display text-5xl md:text-7xl">Cardápio</h1>
-  <p className="mx-auto mt-4 max-w-md text-sm">{menu.notice} Fotos ilustrativas.</p>
-  <Carta/>
+  <p className="mx-auto mt-4 max-w-md text-sm">{menu.notice}</p>
+  <section id="catalogo" aria-label="Catálogo da casa"><Carta/></section>
   <a className="pill mt-10 bg-ink text-paper" href={'https://wa.me/'+c.number+'?text='+encodeURIComponent('Oi, ViLaVi! Posso consultar o cardápio e os preços de hoje?')}>Consultar a casa no WhatsApp</a>
  </main>
 }
