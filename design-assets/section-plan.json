@@ -343,6 +343,14 @@
         "grupos"
       ],
       "reason": "Reservas para confraternizações no Linktree."
+    },
+    {
+      "review_id": "cardapio-digital",
+      "decision": "include",
+      "reason": "QR e acesso à carta",
+      "targets": [
+        "cardapio-digital"
+      ]
     }
   ],
   "cta": "Explorar o menu → #mesa",
@@ -352,6 +360,7 @@
     "globinho",
     "filmes",
     "mesa",
+    "cardapio-digital",
     "perfil",
     "cultura",
     "encomendas",
@@ -605,6 +614,17 @@
       ],
       "states": "static",
       "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "Extensão funcional da seção mesa",
+      "target": "cardapio-digital",
+      "plan": "menu/section-plan.json"
     }
-  ]
+  ],
+  "digital_menu": {
+    "enabled": true,
+    "reason": "Café e bistrô com consumo no salão",
+    "url": "https://freela-mgmt.github.io/vilavi-cafe-taubate/cardapio/",
+    "content_status": "mixed"
+  }
 }

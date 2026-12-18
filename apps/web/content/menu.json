@@ -1,0 +1,69 @@
+{
+  "notice": "Cardápio demonstrativo. Itens e preços ilustrativos, sujeitos à confirmação da casa.",
+  "items": [
+    {
+      "cat": "Cafés",
+      "name": "Café da Mantiqueira",
+      "description": "Grãos das Irmãs Pereira. Consulte a safra do dia.",
+      "photo": 4,
+      "price": 9,
+      "demo": false
+    },
+    {
+      "cat": "Cafés",
+      "name": "Café no Globinho",
+      "description": "Preparado no sifão de vidro. Consulte os horários.",
+      "photo": 22884709,
+      "price": 18,
+      "demo": false
+    },
+    {
+      "cat": "Salgados",
+      "name": "Tortinha de frango",
+      "description": "Releitura do cuscuz com flocão de milho.",
+      "photo": 29535632,
+      "price": 16,
+      "demo": false
+    },
+    {
+      "cat": "Salgados",
+      "name": "Tapioca",
+      "description": "Feita com o recheio do dia. Pergunte pelas opções.",
+      "photo": 37050196,
+      "price": 17,
+      "demo": false
+    },
+    {
+      "cat": "Doces",
+      "name": "Cookie de caramelo",
+      "description": "Caramelo com um toque de flor de sal.",
+      "photo": 5,
+      "price": 12,
+      "demo": false
+    },
+    {
+      "cat": "Doces",
+      "name": "Bolo de nozes",
+      "description": "Por encomenda no fim de ano. Consulte os tamanhos.",
+      "photo": 6133479,
+      "price": null,
+      "demo": false
+    },
+    {
+      "cat": "Bebidas",
+      "name": "Suco vegano",
+      "description": "Consulte as frutas disponíveis no balcão.",
+      "photo": 96974,
+      "price": 13,
+      "demo": false
+    },
+    {
+      "cat": "Bebidas",
+      "name": "Cappuccino",
+      "description": "Café com leite cremoso e espuma fina.",
+      "photo": 0,
+      "price": 14,
+      "demo": true
+    }
+  ]
+}

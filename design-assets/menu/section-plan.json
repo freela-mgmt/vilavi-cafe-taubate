@@ -1,0 +1,6 @@
+{
+  "source": "Foto de painel estático. Sem DOM ou animação a medir.",
+  "observed": "Matriz de quatro colunas com células claras alternadas, nome central acima do produto, preço abaixo.",
+  "adaptation": "Duas linhas de quatro produtos. Fotos ilustrativas em arco como na seção À mesa. Descrição e preço demonstrativo abaixo. Duas colunas abaixo de 768px. Filtros por categoria com estado pressionado, opção Todos, sem busca para oito itens. Transição de cor de 150ms com movimento reduzido respeitado.",
+  "target": "apps/web/src/app/cardapio"
+}

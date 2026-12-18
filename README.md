@@ -25,3 +25,6 @@ Revisão cinematográfica de 18/12/2026. Capítulos e cenas em modo B com pausa,
 - https://www.pexels.com/video/coffee-dripping-from-an-espresso-machine-s-portafilter-6201667/
 - https://www.pexels.com/video/a-man-brewing-an-espresso-7699723/
 - https://www.pexels.com/video/barista-pouring-latte-art-in-coffee-cup-34631479/
+
+## Cardápio digital
+[Prévia da carta](https://freela-mgmt.github.io/vilavi-cafe-taubate/cardapio/) e [arte A6](https://freela-mgmt.github.io/vilavi-cafe-taubate/mesa.pdf). Validar itens, imagens, preços e domínio antes do uso comercial.

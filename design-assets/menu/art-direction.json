@@ -1,0 +1,14 @@
+{
+  "referenceCatalogId": "menu-pinterest-17655675cc5a",
+  "reference": "https://in.pinterest.com/pin/623044929747383044/",
+  "selection": "Sorteio entre modelos gráficos de cafeteria com prévia local disponível.",
+  "identity": "../ui-ux-pro-max.md",
+  "blueprint": "section-plan.json",
+  "snapshot": {
+    "title": "Кофе бренды | Кофейное меню, Мобильное кафе, Кофейня",
+    "method": "Página individual e prévia visual conferidas",
+    "checked_on": "2026-12-18",
+    "http_status": null,
+    "sha256": "a4ff770c0e599bdc1407095ae41bff8655214aad164280da79613fcd3eedf975"
+  }
+}

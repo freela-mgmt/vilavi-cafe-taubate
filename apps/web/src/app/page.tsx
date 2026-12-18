@@ -1,11 +1,12 @@
 'use client'
 import {useState,useRef,useEffect} from 'react'
+import menu from '../../content/menu.json'
 import c from '../../content/site.json'
 import {frames,duration} from './scene'
 const photo=(i:number)=>'/'+c.slug+'/media/'+i+'.webp'
 const wa=(msg:string)=>'https://wa.me/'+c.number+'?text='+encodeURIComponent('Oi, pessoal do ViLaVi! '+msg)
 const ig='https://www.instagram.com/vilavicafebistro/'
-const links=[['A casa','origem'],['Menu','mesa'],['Bastidores','filmes'],['Programação','cultura'],['Visitar','visita']]
+const links=[['A casa','origem'],['Cardápio','cardapio-digital'],['Bastidores','filmes'],['Programação','cultura'],['Visitar','visita']]
 const directions='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.name+' '+c.address)
 function Arrow({turn=0}:{turn?:number}){
  return <svg aria-hidden="true" style={{transform:'rotate('+turn+'deg)'}} width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
@@ -156,7 +157,23 @@ export default function Home(){
  <section id="globinho" className="pad grid items-center gap-9 bg-brand text-paper md:grid-cols-[.85fr_1.15fr] md:gap-[6vw]">
  <div><p className="eyebrow">Método de preparo · Sifão</p><h2 className="my-5">Café no<br/>Globinho.</h2><p className="prosecopy">A água sobe pelo vidro, encontra o café e volta para o globo de baixo. Na mesa, dá para ver a bebida ganhar cor antes do primeiro gole.</p><p className="prosecopy my-5">A casa divulga esse preparo das 13h às 15h. Confirme antes de vir.</p><a href={wa('Vai ter café no Globinho hoje?')} className="textlink">Consultar o preparo de hoje <Arrow turn={-45}/></a></div>
  <Reel code="Dgmzj3iBk1p" title="O preparo no Globinho" wide/></section>
- <Films/><Menu/><Quiz/><Calendar/>
+ <Films/><Menu/>
+ <section className="pad grid items-center gap-10 bg-ink text-paper md:grid-cols-[1fr_auto]" id="cardapio-digital">
+ <div className="max-w-2xl">
+ <p className="eyebrow">ViLaVi Café Bistrô</p>
+ <h2 className="my-5">Cardápio digital.</h2>
+ <p className="prosecopy mb-6">Escaneie o QR Code ou abra o cardápio aqui mesmo.</p>
+ <Link light href={'/'+c.slug+'/cardapio/'}>Ver cardápio digital</Link>
+ <p className="mt-5 max-w-md text-sm">{menu.notice}</p>
+ </div>
+ <div className="max-w-xs text-center">
+ <img className="mx-auto w-48" src={'/'+c.slug+'/cardapio-qr.png'} alt="QR Code para o cardápio do ViLaVi Café Bistrô"/>
+ <p className="my-3 text-sm">Depois de confirmar o cardápio e o endereço definitivo, imprima o QR Code e coloque uma cópia em cada mesa.</p>
+ <div className="flex flex-wrap justify-center gap-x-5 text-sm underline underline-offset-4">
+ <a className="py-3" download href={'/'+c.slug+'/cardapio-qr.svg'}>Baixar QR em SVG</a>
+ <a className="py-3" download href={'/'+c.slug+'/mesa.pdf'}>Imprimir em PDF</a></div></div>
+ </section>
+ <Quiz/><Calendar/>
  <section id="encomendas" className="pad grid items-center gap-10 bg-brand text-paper md:grid-cols-2 md:gap-[7vw]">
  <div><p className="eyebrow">Encomendas · Retirada no bistrô</p><h2 className="my-5">ViLaVi pra levar.</h2><p className="prosecopy mb-8">Vai reunir a família? O bolo de nozes faz parte das encomendas de fim de ano. Consulte os sabores disponíveis, o tamanho e a data de retirada.</p><Link light href={wa('Quero encomendar um bolo. Podemos conversar sobre sabores, tamanhos e retirada?')}>Encomendar um bolo</Link></div>
  <div className="mx-auto w-full max-w-[420px]"><Embed title="Bolo de nozes do ViLaVi" style="h-[min(133vw,535px)] w-full rounded-xl bg-white bg-white" src="https://www.instagram.com/p/DgDB7_9BRgM/embed/"/><a className="textlink mt-3" href={ig+'p/DgDB7_9BRgM/'}>Ver o bolo no Instagram <Arrow turn={-45}/></a></div>
