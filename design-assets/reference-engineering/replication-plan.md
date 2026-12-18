@@ -1,0 +1,10 @@
+- header → #inicio · Vídeo, marca, atalhos, miniaturas e faixa de especialidades
+- history → #origem · Grãos das Irmãs Pereira em colagem
+- coffee-cycle → #globinho · Preparo local em sifão em vez da cadeia produtiva
+- ddd → #filmes · Índice de vídeos próprios no lugar da revista
+- coffee-culture → #mesa · Escolhas de balcão no lugar das unidades de formação
+- quiz → #perfil · Pergunta de sabor e resposta local
+- coffee-journal → #cultura · Agenda verificada em vez do jornal
+- sustainability → #encomendas · Encomendas e reservas substituem o programa corporativo sem alegar iniciativas ambientais
+- sustainability → #grupos · Encomendas e reservas substituem o programa corporativo sem alegar iniciativas ambientais
+- footer → #visita · Contato, rota e navegação do café

@@ -1,7 +1,12 @@
-// Position along the same four trajectories in the site and the editable scene.
-export function pose(i, progress) {
-  const [x,y,angle,drift] = [[-1,-1,-10,1],[1,-1,8,.75],[-1,1,7,.7],[1,1,-7,1]][i]
-  const p = Math.min(1,Math.max(0,progress))
-  const t = p*p*(3-2*p)
-  return 'translate(-50%,-50%) translate('+x*(14+23*t*drift)+'vw,'+y*(10+16*t)+'vh) rotate('+angle*(.3+t)+'deg) scale('+(.78+.24*t)+')'
+// Amostras do fade da Delta, normalizadas no primeiro segundo da troca.
+export const stops = [0,.261,.397,.622,.808,1]
+export const alpha = [0,0,.033,.504,.937,1]
+export const fade = [1,.927,.742,.209,.027,0]
+export const duration = [12000,14600,12000]
+export function frames(enter){
+ return stops.map((offset,i)=>{
+ const opacity = (enter?alpha:fade)[i]
+ const y=(enter?40:-40)*(1-opacity)
+ return {offset,opacity,transform:'translateY('+y+'px) scale('+(enter?1.1-.05*opacity:1.05)+')'}
+ })
 }

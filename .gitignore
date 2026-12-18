@@ -3,3 +3,8 @@ node_modules/
 out/
 .turbo/
 .env*
+
+# Pesquisa bruta e árvore do site de referência permanecem locais
+/design-assets/reference-engineering/tree.json
+/design-assets/reference-engineering/slots.json
+/design-assets/reference-engineering/evidence-manifest.json

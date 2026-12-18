@@ -19,3 +19,9 @@ https://www.pexels.com/photo/230325/
 https://www.pexels.com/photo/2159106/
 https://www.pexels.com/photo/373639/
 https://www.pexels.com/photo/312418/
+
+Revisão cinematográfica de 18/12/2026. Capítulos e cenas em modo B com pausa, movimento reduzido e seleção manual. Vídeos de banco ilustrativos, sem som, adaptados para a abertura.
+
+- https://www.pexels.com/video/coffee-dripping-from-an-espresso-machine-s-portafilter-6201667/
+- https://www.pexels.com/video/a-man-brewing-an-espresso-7699723/
+- https://www.pexels.com/video/barista-pouring-latte-art-in-coffee-cup-34631479/

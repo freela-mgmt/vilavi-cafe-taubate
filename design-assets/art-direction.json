@@ -9,19 +9,41 @@
       "original_url": "https://deltacafes.com/en"
     }
   ],
-  "mode": "C",
+  "mode": "B",
   "cinematic": true,
-  "blueprint": {
-    "reference": "Delta Cafés",
-    "evidence": "research/vilavi-cafe-taubate/v2/d1440.json e d390.json, mais reference/*dom.json",
-    "layouts": [
-      "Abertura de tela cheia com três capítulos indexados, assinatura central e texto inferior esquerdo.",
-      "Corte para marrom e fotos flutuantes em profundidade ao redor de título central.",
-      "Catálogo de escolhas e narrativa do preparo com mídia.",
-      "Quiz em fundo claro, registros e agenda.",
-      "Contato e navegação no fechamento."
-    ],
-    "limitations": "Adaptação de escopo local. Sem navegação corporativa, trilha ou duplicação de mídia. Tempos e paralaxe estimados. Galeria e agenda adaptadas às fontes sociais.",
-    "mode": "B + C"
+  "reference_engineering": {
+    "path": "reference-engineering/blueprint.json",
+    "sha256": "96628449b553762b7cfabdb36ad3bb6000c423efeeef19357ba861b51accd147",
+    "version": 1,
+    "report": "reference-engineering/report.md",
+    "manifest": "reference-engineering/evidence-manifest.json",
+    "coverage": {
+      "1440": {
+        "scroll": "evidence/1440scroll.json",
+        "viewport": [
+          1440,
+          900
+        ],
+        "coverage": "verified"
+      },
+      "768": {
+        "scroll": "evidence/768scroll.json",
+        "viewport": [
+          768,
+          900
+        ],
+        "coverage": "partial"
+      },
+      "390": {
+        "scroll": "evidence/390scroll.json",
+        "viewport": [
+          390,
+          844
+        ],
+        "coverage": "verified"
+      }
+    },
+    "replication_readiness": "ready",
+    "origin": "catalog/art-directions/references/taubate-ref-be9bac871285/engineering"
   }
 }

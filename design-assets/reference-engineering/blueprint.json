@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "id": "taubate-ref-be9bac871285",
+  "original_url": "https://deltacafes.com/en",
+  "date": "2026-12-18",
+  "pages": [
+    {
+      "id": "home",
+      "route": "/en",
+      "scroll_root": "window",
+      "order": [
+        "header",
+        "history",
+        "coffee-cycle",
+        "ddd",
+        "coffee-culture",
+        "quiz",
+        "coffee-journal",
+        "sustainability",
+        "footer"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "page": "home",
+      "order": 0,
+      "geometry": {
+        "1440": [
+          0,
+          0,
+          1440,
+          1127
+        ],
+        "768": [
+          0,
+          0,
+          768,
+          1085
+        ],
+        "390": [
+          0,
+          0,
+          390,
+          1030
+        ]
+      },
+      "roots": {
+        "1440": "1440-584",
+        "768": "768-544",
+        "390": "390-212"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "history",
+      "page": "home",
+      "order": 1,
+      "geometry": {
+        "1440": [
+          0,
+          1127,
+          1440,
+          1487
+        ],
+        "768": [
+          0,
+          1085,
+          768,
+          1255
+        ],
+        "390": [
+          0,
+          1030,
+          390,
+          992
+        ]
+      },
+      "roots": {
+        "1440": "1440-1077",
+        "768": "768-1037",
+        "390": "390-658"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "coffee-cycle",
+      "page": "home",
+      "order": 2,
+      "geometry": {
+        "1440": [
+          0,
+          2614,
+          1440,
+          1087
+        ],
+        "768": [
+          0,
+          2340,
+          768,
+          951
+        ],
+        "390": [
+          0,
+          2022,
+          390,
+          895
+        ]
+      },
+      "roots": {
+        "1440": "1440-1176",
+        "768": "768-1103",
+        "390": "390-724"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "ddd",
+      "page": "home",
+      "order": 3,
+      "geometry": {
+        "1440": [
+          0,
+          3701,
+          1440,
+          1049
+        ],
+        "768": [
+          0,
+          3291,
+          768,
+          900
+        ],
+        "390": [
+          0,
+          2917,
+          390,
+          844
+        ]
+      },
+      "roots": {
+        "1440": "1440-1217",
+        "768": "768-1144",
+        "390": "390-765"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "coffee-culture",
+      "page": "home",
+      "order": 4,
+      "geometry": {
+        "1440": [
+          0,
+          4749,
+          1440,
+          835
+        ],
+        "768": [
+          0,
+          4191,
+          768,
+          1110
+        ],
+        "390": [
+          0,
+          3761,
+          390,
+          1516
+        ]
+      },
+      "roots": {
+        "1440": "1440-1338",
+        "768": "768-1265",
+        "390": "390-886"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "quiz",
+      "page": "home",
+      "order": 5,
+      "geometry": {
+        "1440": [
+          0,
+          5579,
+          1440,
+          1935
+        ],
+        "768": [
+          0,
+          5296,
+          768,
+          1755
+        ],
+        "390": [
+          0,
+          5272,
+          390,
+          1477
+        ]
+      },
+      "roots": {
+        "1440": "1440-1384",
+        "768": "768-1311",
+        "390": "390-932"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "coffee-journal",
+      "page": "home",
+      "order": 6,
+      "geometry": {
+        "1440": [
+          0,
+          7509,
+          1440,
+          761
+        ],
+        "768": [
+          0,
+          7046,
+          768,
+          921
+        ],
+        "390": [
+          0,
+          6744,
+          390,
+          847
+        ]
+      },
+      "roots": {
+        "1440": "1440-1687",
+        "768": "768-1614",
+        "390": "390-1235"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "sustainability",
+      "page": "home",
+      "order": 7,
+      "geometry": {
+        "1440": [
+          0,
+          8269,
+          1440,
+          1438
+        ],
+        "768": [
+          0,
+          7968,
+          768,
+          1154
+        ],
+        "390": [
+          0,
+          7590,
+          390,
+          1134
+        ]
+      },
+      "roots": {
+        "1440": "1440-1778",
+        "768": "768-1705",
+        "390": "390-1326"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    },
+    {
+      "id": "footer",
+      "page": "home",
+      "order": 8,
+      "geometry": {
+        "1440": [
+          0,
+          9708,
+          1440,
+          1450
+        ],
+        "768": [
+          0,
+          9122,
+          768,
+          1939
+        ],
+        "390": [
+          0,
+          8725,
+          390,
+          2117
+        ]
+      },
+      "roots": {
+        "1440": "1440-1810",
+        "768": "768-1737",
+        "390": "390-1358"
+      },
+      "evidence": [
+        "evidence/1440dom.json",
+        "evidence/768dom.json",
+        "evidence/390dom.json"
+      ]
+    }
+  ],
+  "layout_tree": {
+    "path": "tree.json",
+    "sha256": "47a1dadfa08cc54ca28fc344864400007ff629572dba1249ddf95e6bb06a83dc"
+  },
+  "media_slots": {
+    "path": "slots.json",
+    "sha256": "0ad453ae13bf98577d78fae8231e544b0b904063631256c4d6392ba4ed0d4cc2"
+  },
+  "motion_spec": [
+    {
+      "id": "chapters",
+      "section": "header",
+      "selector": ".background-container .item",
+      "mode": "B",
+      "trigger": "clique/avanço",
+      "out": "opacity 1→0, y 0→−40px",
+      "entry": "opacity 0→1, y 40→0px, scale 1.10→1.05",
+      "ms": [
+        0,
+        261,
+        397,
+        622,
+        808,
+        1007
+      ],
+      "opacity": [
+        0,
+        0,
+        0.033,
+        0.504,
+        0.937,
+        1
+      ],
+      "evidence": [
+        "evidence/1440transition.json",
+        "evidence/390transition.json"
+      ]
+    },
+    {
+      "id": "rail",
+      "section": "header",
+      "selector": ".products-carousel-container",
+      "mode": "B",
+      "trigger": "tempo",
+      "px_s": [
+        72,
+        20.5
+      ],
+      "evidence": [
+        "evidence/1440time.json",
+        "evidence/390time.json"
+      ]
+    },
+    {
+      "id": "float",
+      "section": "history",
+      "mode": "B",
+      "selector": ".photos .item",
+      "trigger": "tempo e deslocamento da página",
+      "evidence": [
+        "evidence/1440scroll.json",
+        "evidence/768scroll.json",
+        "evidence/390scroll.json"
+      ],
+      "samples": "x,y,w,h,transform,opacity. Subtrair topo da seção para obter y local. Sem pin comprovado."
+    },
+    {
+      "id": "quiz",
+      "section": "quiz",
+      "mode": "B",
+      "trigger": "entrada na viewport",
+      "selector": "[data-component=quiz]",
+      "evidence": [
+        "evidence/1440qscroll.json",
+        "evidence/390qscroll.json"
+      ],
+      "status": "Escala inicial 0.602 e 0.617, depois 0.845 e 0.853, final 0.92 mantido no retorno. Anel independente do scroll."
+    }
+  ],
+  "evidence": {
+    "path": "evidence-manifest.json",
+    "sha256": "f269f057f1d36dc0adbff6e4ac74f2f796dc3de531bb02c23493fbef1f826a04"
+  },
+  "coverage": {
+    "1440": {
+      "scroll": "evidence/1440scroll.json",
+      "viewport": [
+        1440,
+        900
+      ],
+      "coverage": "verified"
+    },
+    "768": {
+      "scroll": "evidence/768scroll.json",
+      "viewport": [
+        768,
+        900
+      ],
+      "coverage": "partial"
+    },
+    "390": {
+      "scroll": "evidence/390scroll.json",
+      "viewport": [
+        390,
+        844
+      ],
+      "coverage": "verified"
+    }
+  },
+  "measurement_quality": {
+    "measured": "DOM CSS px, tempo em ms, escala e opacidade, DPR1. Viewports independentes.",
+    "estimated": "interpolação, recortes e fase das oscilações. Sem inferência de backend."
+  },
+  "technology_findings": [
+    "Nuxt/Vue conforme Open Design",
+    "vídeos HTML e transformações CSS computadas. Biblioteca exata desconhecida"
+  ],
+  "interactions": [
+    "menu e troca de capítulos",
+    "faixa contínua",
+    "rolagem de ida e volta",
+    "perfil de café"
+  ],
+  "fidelity_contract": "report.md",
+  "replication_readiness": "ready",
+  "scope": "Página inicial. Composição e comportamento do café. Sem fluxos internos corporativos, som ou questionário remoto."
+}

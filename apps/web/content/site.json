@@ -1,9 +1,179 @@
 {
- "name":"ViLaVi Café Bistrô","slug":"vilavi-cafe-taubate","number":"5512997970776",
- "desc":"Cafés especiais de Carmo de Minas, cozinha artesanal e encontros culturais em Taubaté. Conheça o ViLaVi, perto do Sítio do Picapau Amarelo.",
- "address":"Av. Monteiro Lobato, 163, Chácara do Visconde, Taubaté, SP",
- "chapters":[["Cafés especiais","Café com","história.","Conhecer os cafés","origem"],["Cozinha artesanal","À mesa,","sem pressa.","Explorar o menu","mesa"],["Arte e cultura","A casa","é sua.","Ver programação","cultura"]],
- "menu":[["Cafés",9,[["Cafés da Mantiqueira","A seleção das Irmãs Pereira muda com a safra. Pergunte quais grãos estão no moinho hoje."],["Café no Globinho","Um preparo com sifão de vidro, feito para acompanhar de perto. Consulte o horário do dia."]]],["Salgados",1,[["Tortinha de frango","A cozinha da casa usa flocão de milho nesta releitura do cuscuz."],["Tapiocas","Para um lanche leve. Confira os recheios disponíveis no balcão."]]],["Doces",5,[["Cookie de caramelo","O toque de flor de sal equilibra a doçura do caramelo."],["Bolo de nozes","Uma das criações de fim de ano da casa. Consulte as datas de encomenda."]]],["Bebidas",7,[["Sucos veganos","Pergunte quais sabores a cozinha está preparando hoje."]]]],
- "films":[["DgM5mHyJ52u","Uma volta pelo ViLaVi","A casa"],["Dg48-Klh0H3","Dois cafés, duas escolhas","Na bancada"],["Dg-82O6pDCW","Da tapioca ao cookie","Cozinha"],["DgQUNXqid4c","A tortinha de frango","Receita da casa"],["Df2eBB0vwm4","De onde veio o café?","Histórias"]],
- "events":[["2026-12-19","19 e 20 dez","Inauguração dos murais","Arte de Felipe Rezende, o IFI, nas paredes do ViLaVi."],["2026-12-13","13 dez","Encontro sensorial","Uma tarde de aromas e métodos de preparo com Carol do Valle, do Café Coado Clube."],["2026-12-12","12 dez","Pintura de xícaras","Oficina de pontilhismo para criar uma peça à mão."],["2026-12-05","05 e 06 dez","Feira de artesanato","Dois dias de encontro com artesãos e suas criações."]]
+  "name": "ViLaVi Café Bistrô",
+  "slug": "vilavi-cafe-taubate",
+  "number": "5512997970776",
+  "desc": "Cafés especiais de Carmo de Minas, cozinha artesanal e encontros culturais em Taubaté. Conheça o ViLaVi, perto do Sítio do Picapau Amarelo.",
+  "address": "Av. Monteiro Lobato, 163, Chácara do Visconde, Taubaté, SP",
+  "chapters": [
+    [
+      "Cafés especiais",
+      "Café com",
+      "história.",
+      "Conheça a origem",
+      "origem"
+    ],
+    [
+      "Cozinha artesanal",
+      "À mesa,",
+      "sem pressa.",
+      "Explorar o menu",
+      "mesa"
+    ],
+    [
+      "Arte e cultura",
+      "A casa",
+      "é sua.",
+      "Ver programação",
+      "cultura"
+    ]
+  ],
+  "menu": [
+    [
+      "Cafés",
+      9,
+      [
+        [
+          "Cafés da Mantiqueira",
+          "A seleção das Irmãs Pereira muda com a safra. Pergunte quais grãos estão no moinho hoje."
+        ],
+        [
+          "Café no Globinho",
+          "Um preparo com sifão de vidro, feito para acompanhar de perto. Consulte o horário do dia."
+        ]
+      ]
+    ],
+    [
+      "Salgados",
+      1,
+      [
+        [
+          "Tortinha de frango",
+          "A cozinha da casa usa flocão de milho nesta releitura do cuscuz."
+        ],
+        [
+          "Tapiocas",
+          "Para um lanche leve. Confira os recheios disponíveis no balcão."
+        ]
+      ]
+    ],
+    [
+      "Doces",
+      5,
+      [
+        [
+          "Cookie de caramelo",
+          "O toque de flor de sal equilibra a doçura do caramelo."
+        ],
+        [
+          "Bolo de nozes",
+          "Uma das criações de fim de ano da casa. Consulte as datas de encomenda."
+        ]
+      ]
+    ],
+    [
+      "Bebidas",
+      7,
+      [
+        [
+          "Sucos veganos",
+          "Pergunte quais sabores a cozinha está preparando hoje."
+        ]
+      ]
+    ]
+  ],
+  "films": [
+    [
+      "DgM5mHyJ52u",
+      "Uma volta pelo ViLaVi",
+      "A casa"
+    ],
+    [
+      "Dg48-Klh0H3",
+      "Dois cafés, duas escolhas",
+      "Na bancada"
+    ],
+    [
+      "Dg-82O6pDCW",
+      "Da tapioca ao cookie",
+      "Cozinha"
+    ],
+    [
+      "DgQUNXqid4c",
+      "A tortinha de frango",
+      "Receita da casa"
+    ],
+    [
+      "Df2eBB0vwm4",
+      "De onde veio o café?",
+      "Histórias"
+    ]
+  ],
+  "events": [
+    [
+      "2026-12-19",
+      "19 e 20 dez",
+      "Inauguração dos murais",
+      "Arte de Felipe Rezende, o IFI, nas paredes do ViLaVi."
+    ],
+    [
+      "2026-12-13",
+      "13 dez",
+      "Encontro sensorial",
+      "Uma tarde de aromas e métodos de preparo com Carol do Valle, do Café Coado Clube."
+    ],
+    [
+      "2026-12-12",
+      "12 dez",
+      "Pintura de xícaras",
+      "Oficina de pontilhismo para criar uma peça à mão."
+    ],
+    [
+      "2026-12-05",
+      "05 e 06 dez",
+      "Feira de artesanato",
+      "Dois dias de encontro com artesãos e suas criações."
+    ]
+  ],
+  "highlights": [
+    [
+      "Cafés especiais",
+      9,
+      "mesa"
+    ],
+    [
+      "Cozinha artesanal",
+      1,
+      "mesa"
+    ],
+    [
+      "Cookie de caramelo",
+      5,
+      "mesa"
+    ],
+    [
+      "Métodos",
+      7,
+      "globinho"
+    ],
+    [
+      "Carmo de Minas",
+      3,
+      "origem"
+    ],
+    [
+      "Na bancada",
+      8,
+      "filmes"
+    ],
+    [
+      "Encontros",
+      2,
+      "grupos"
+    ],
+    [
+      "Perfil de café",
+      0,
+      "perfil"
+    ]
+  ]
 }

@@ -3,7 +3,7 @@
   "segment": "cafeteria",
   "selected_version": "v3",
   "artDirectionId": "taubate-ref-be9bac871285",
-  "artDirectionSha256": "3421ee030fb505efd894f395f9ea66c2dfa30f0e06a9e505d854031bab43efc9",
+  "artDirectionSha256": "cf5b4ea562a6b15c97c06d6b63f9488d76b3679e6e043c3d66392a6c672c7a04",
   "catalog": "catalog/segments/segment-recipes.json",
   "catalog_sha256": "87ce4a09b296d8c03140c4d15ea7f285501f204c9ced26d32e41e84ab56d69bd",
   "schema_version": "1.0.0",
@@ -349,14 +349,262 @@
   "sequence": [
     "inicio",
     "origem",
-    "mesa",
     "globinho",
-    "perfil",
     "filmes",
+    "mesa",
+    "perfil",
     "cultura",
     "encomendas",
     "grupos",
     "visita"
   ],
-  "mobile": "Empilhar imagem e texto, abrir índice no menu, priorizar toque. Sem movimento reduzir a quadros legíveis."
+  "mobile": "Empilhar imagem e texto, abrir índice no menu, priorizar toque. Sem movimento reduzir a quadros legíveis.",
+  "reference_mapping": [
+    {
+      "reference": "header",
+      "target": "inicio",
+      "roots": {
+        "1440": "1440-584",
+        "768": "768-544",
+        "390": "390-212"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=header",
+      "motions": [
+        "chapters",
+        "rail"
+      ],
+      "reason": "Vídeo, marca, atalhos, miniaturas e faixa de especialidades",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#inicio",
+      "component": "Opening",
+      "assets": [
+        "6201667",
+        "clip5870",
+        "1",
+        "7699723"
+      ],
+      "states": "B",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "history",
+      "target": "origem",
+      "roots": {
+        "1440": "1440-1077",
+        "768": "768-1037",
+        "390": "390-658"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=history",
+      "motions": [
+        "float"
+      ],
+      "reason": "Grãos das Irmãs Pereira em colagem",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#origem",
+      "component": "Origin",
+      "assets": [
+        "1",
+        "8",
+        "3",
+        "7",
+        "5",
+        "2",
+        "0",
+        "4",
+        "9"
+      ],
+      "states": "B",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "coffee-cycle",
+      "target": "globinho",
+      "roots": {
+        "1440": "1440-1176",
+        "768": "768-1103",
+        "390": "390-724"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=coffee-cycle",
+      "motions": [],
+      "reason": "Preparo local em sifão em vez da cadeia produtiva",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#globinho",
+      "component": "Home",
+      "assets": [
+        "4",
+        "Dgmzj3iBk1p"
+      ],
+      "states": "ui",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "ddd",
+      "target": "filmes",
+      "roots": {
+        "1440": "1440-1217",
+        "768": "768-1144",
+        "390": "390-765"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=ddd",
+      "motions": [],
+      "reason": "Índice de vídeos próprios no lugar da revista",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#filmes",
+      "component": "Films",
+      "assets": [
+        "site.json/films"
+      ],
+      "states": "ui",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "coffee-culture",
+      "target": "mesa",
+      "roots": {
+        "1440": "1440-1338",
+        "768": "768-1265",
+        "390": "390-886"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=coffee-culture",
+      "motions": [],
+      "reason": "Escolhas de balcão no lugar das unidades de formação",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#mesa",
+      "component": "Menu",
+      "assets": [
+        "site.json/menu"
+      ],
+      "states": "ui",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "quiz",
+      "target": "perfil",
+      "roots": {
+        "1440": "1440-1384",
+        "768": "768-1311",
+        "390": "390-932"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=quiz",
+      "motions": [
+        "quiz"
+      ],
+      "reason": "Pergunta de sabor e resposta local",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#perfil",
+      "component": "Quiz",
+      "assets": [
+        "3",
+        "4",
+        "9",
+        "5",
+        "1",
+        "8",
+        "7",
+        "0"
+      ],
+      "states": "B",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "coffee-journal",
+      "target": "cultura",
+      "roots": {
+        "1440": "1440-1687",
+        "768": "768-1614",
+        "390": "390-1235"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=coffee-journal",
+      "motions": [],
+      "reason": "Agenda verificada em vez do jornal",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#cultura",
+      "component": "Calendar",
+      "assets": [
+        "site.json/events"
+      ],
+      "states": "static",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "sustainability",
+      "target": "encomendas",
+      "roots": {
+        "1440": "1440-1778",
+        "768": "768-1705",
+        "390": "390-1326"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=sustainability",
+      "motions": [],
+      "reason": "Encomendas e reservas substituem o programa corporativo sem alegar iniciativas ambientais",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#encomendas",
+      "component": "Home",
+      "assets": [
+        "DgDB7_9BRgM"
+      ],
+      "states": "ui",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "sustainability",
+      "target": "grupos",
+      "roots": {
+        "1440": "1440-1778",
+        "768": "768-1705",
+        "390": "390-1326"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=sustainability",
+      "motions": [],
+      "reason": "Encomendas e reservas substituem o programa corporativo sem alegar iniciativas ambientais",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#grupos",
+      "component": "Home",
+      "assets": [
+        "2"
+      ],
+      "states": "static",
+      "implementation": "apps/web/src/app/globals.css"
+    },
+    {
+      "reference": "footer",
+      "target": "visita",
+      "roots": {
+        "1440": "1440-1810",
+        "768": "768-1737",
+        "390": "390-1358"
+      },
+      "nodes": "descendants",
+      "slots": "slots.json section=footer",
+      "motions": [],
+      "reason": "Contato, rota e navegação do café",
+      "route": "/",
+      "file": "apps/web/src/app/page.tsx",
+      "selector": "#visita",
+      "component": "Home",
+      "assets": [
+        "site.json/address"
+      ],
+      "states": "static",
+      "implementation": "apps/web/src/app/globals.css"
+    }
+  ]
 }
