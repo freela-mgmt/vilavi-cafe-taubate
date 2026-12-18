@@ -1,3 +1,5 @@
 :HL["/vilavi-cafe-taubate/_next/static/css/5d0fd04adf53b6fb.css","style"]
+:HL["/vilavi-cafe-taubate/media/6201667.webp","image",{"fetchPriority":"high"}]
+:HL["/vilavi-cafe-taubate/media/0.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"cNLVuKNjHUE356vlJFtO5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Zt55HSam9wuQTbdfeyKog","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
