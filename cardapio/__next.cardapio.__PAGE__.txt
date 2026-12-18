@@ -1,29 +1,30 @@
 1:"$Sreact.fragment"
 2:I[573,[],""]
 3:I[2697,[],""]
-a:"static/chunks/app/cardapio/page-73a1924e1feb4aa4.js"
-b:I[6956,["412","$a"],"default"]
-c:I[6992,[],"OutletBoundary"]
-d:"$Sreact.suspense"
-10:"ViewportBoundary"
-11:I[6992,[],"$10"]
-12:"MetadataBoundary"
-13:I[6992,[],"$12"]
-:HL["/vilavi-cafe-taubate/_next/static/css/57cf8e2d119c1b76.css","style"]
+a:"static/chunks/956-883443a4b3340620.js"
+b:"static/chunks/app/cardapio/page-c68f748ce8d1148b.js"
+c:I[6956,["956","$a","412","$b"],"default"]
+d:I[6992,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[6992,[],"$11"]
+13:"MetadataBoundary"
+14:I[6992,[],"$13"]
+:HL["/vilavi-cafe-taubate/_next/static/css/d6fc9cf53e740810.css","style"]
 :HL["/vilavi-cafe-taubate/media/6201667.webp","image",{"fetchPriority":"high"}]
 :HL["/vilavi-cafe-taubate/media/0.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 5:X
 8:X
 8:C
-9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-7xl px-3 pb-14 text-center sm:px-8","children":[["$","header",null,{"className":"mb-7 flex items-center justify-between border-b border-ink/30 py-3","children":[["$","a",null,{"className":"textlink","href":"/vilavi-cafe-taubate/#cardapio-digital","children":"← Voltar ao site"}],["$","span",null,{"className":"font-display text-lg sm:text-2xl","children":"ViLaVi Café Bistrô"}]]}],["$","h1",null,{"className":"font-display text-5xl md:text-7xl","children":"Cardápio"}],["$","p",null,{"className":"mx-auto mt-4 max-w-md text-sm","children":["Cardápio demonstrativo. Itens e preços ilustrativos, sujeitos à confirmação da casa."," Fotos ilustrativas."]}],["$","$Lb",null,{}],["$","a",null,{"className":"pill mt-10 bg-ink text-paper","href":"https://wa.me/5512997970776?text=Oi%2C%20ViLaVi!%20Posso%20consultar%20o%20card%C3%A1pio%20e%20os%20pre%C3%A7os%20de%20hoje%3F","children":"Consultar a casa no WhatsApp"}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$5"}}]]
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-7xl px-3 pb-14 text-center sm:px-8","children":[["$","header",null,{"className":"mb-7 flex items-center justify-between border-b border-ink/30 py-3","children":[["$","a",null,{"className":"textlink","href":"/vilavi-cafe-taubate/#cardapio-digital","children":"← Voltar ao site"}],["$","span",null,{"className":"font-display text-lg sm:text-2xl","children":"ViLaVi Café Bistrô"}]]}],["$","h1",null,{"className":"font-display text-5xl md:text-7xl","children":"Cardápio"}],["$","p",null,{"className":"mx-auto mt-4 max-w-md text-sm","children":"Preços do catálogo da casa em 18/12/2026. Confirme a disponibilidade e os valores de hoje com a equipe."}],["$","section",null,{"id":"catalogo","aria-label":"Catálogo da casa","children":["$","$Lc",null,{}]}],["$","a",null,{"className":"pill mt-10 bg-ink text-paper","href":"https://wa.me/5512997970776?text=Oi%2C%20ViLaVi!%20Posso%20consultar%20o%20card%C3%A1pio%20e%20os%20pre%C3%A7os%20de%20hoje%3F","children":"Consultar a casa no WhatsApp"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$5"}}]]
 6:[["children",{"s":"cardapio","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vilavi-cafe-taubate/_next/static/css/57cf8e2d119c1b76.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"image","href":"/vilavi-cafe-taubate/media/6201667.webp","fetchPriority":"high"}],["$","link",null,{"rel":"preload","as":"font","href":"/vilavi-cafe-taubate/media/0.woff2","type":"font/woff2","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"bg-paper font-body text-ink","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cardápio | ViLaVi Café Bistrô"}],["$","meta","1",{"name":"description","content":"Cafés, salgados, doces e bebidas do ViLaVi em Taubaté. Cardápio demonstrativo. Itens e preços ilustrativos, sujeitos à confirmação da casa."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://freela-mgmt.github.io/vilavi-cafe-taubate/cardapio/"}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$5"}},"a":"$@15","u":"$@16","b":"i9jbvSdA-7XAehpCHO12X"}
-e:null
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vilavi-cafe-taubate/_next/static/css/d6fc9cf53e740810.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"image","href":"/vilavi-cafe-taubate/media/6201667.webp","fetchPriority":"high"}],["$","link",null,{"rel":"preload","as":"font","href":"/vilavi-cafe-taubate/media/0.woff2","type":"font/woff2","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"bg-paper font-body text-ink","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cardápio | ViLaVi Café Bistrô"}],["$","meta","1",{"name":"description","content":"Cafés, salgados, doces e bebidas do ViLaVi em Taubaté. Preços do catálogo da casa em 18/12/2026. Confirme a disponibilidade e os valores de hoje com a equipe."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://freela-mgmt.github.io/vilavi-cafe-taubate/cardapio/"}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$5"}},"a":"$@16","u":"$@17","b":"o_w4K-gvzuPsSwXN9Ktdv"}
+f:null
 5:300
-16:true
+17:true
 5:C
-15:0
+16:0
 7:"$undefined"
 4:"$undefined"
-14:"$undefined"
-f:"$undefined"
+15:"$undefined"
+10:"$undefined"
